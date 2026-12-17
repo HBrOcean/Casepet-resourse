@@ -1,0 +1,57 @@
+{
+  "slug": "schneider",
+  "id": "3029",
+  "name_zh": "斯奈德",
+  "name_en": "Schneider",
+  "source_page": "https://uttu.merui.net/profiles/schneider/",
+  "skins": [
+    {
+      "id": "302901",
+      "slug": "default",
+      "zh": "默认",
+      "en": "Default",
+      "category": "default"
+    },
+    {
+      "id": "302902",
+      "slug": "insight",
+      "zh": "N/A",
+      "en": "Insight Garment",
+      "category": "insight"
+    }
+  ],
+  "file_count": 17,
+  "bytes": 3949850,
+  "category_counts": {
+    "signature": 1,
+    "illustration": 1,
+    "illustration-l2d": 1,
+    "portrait": 1,
+    "skin-card": 1,
+    "avatar": 1,
+    "chibi": 1,
+    "udimo": 1,
+    "chibi-model": 3,
+    "spine-model": 3,
+    "udimo-model": 3
+  },
+  "files": [
+    "characters/schneider/signature/3029_schneider.webp",
+    "characters/schneider/images/illustration/302901_default.webp",
+    "characters/schneider/images/illustration-l2d/302901_default.webp",
+    "characters/schneider/images/portrait/302901_default.webp",
+    "characters/schneider/images/skin-card/302901_default.webp",
+    "characters/schneider/images/avatar/302901_default.webp",
+    "characters/schneider/images/chibi/302901_default.webp",
+    "characters/schneider/images/udimo/302901_default.webp",
+    "characters/schneider/models/chibi/302901/302901.skel",
+    "characters/schneider/models/chibi/302901/302901.atlas",
+    "characters/schneider/models/chibi/302901/302901.webp",
+    "characters/schneider/models/spine/302901/302901.skel",
+    "characters/schneider/models/spine/302901/302901.atlas",
+    "characters/schneider/models/spine/302901/302901.webp",
+    "characters/schneider/models/udimo/302901/302901.skel",
+    "characters/schneider/models/udimo/302901/302901.atlas",
+    "characters/schneider/models/udimo/302901/302901.webp"
+  ]
+}
