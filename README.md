@@ -1,1 +1,208 @@
-# Casepet-resourse
+# casepet-resourse
+
+[casepet](https://github.com/Fletus-cry/casepet) 的配套角色素材资源库，素材取自游戏资料站
+[uttu.merui.net](https://uttu.merui.net)，首批收录三名角色：
+
+| 角色 | 英文名 | 角色 ID | 皮肤数 | 文件数 | 体积 |
+| --- | --- | --- | --- | --- | --- |
+| 十四行诗 | Sonetto | 3023 | 6 | 233 | 48.1 MiB |
+| 星锑 | Regulus | 3025 | 5 | 124 | 40.5 MiB |
+| APPLe先生 | APPLe | 3028 | 4 | 54 | 8.0 MiB |
+| **合计** | | | **15** | **411** | **96.6 MiB** |
+
+> 素材版权归《重返未来：1999》权利方所有，仅供个人学习交流，**不得商用**。详见文末「版权与使用说明」。
+
+---
+
+## 一、素材来源与获取方式
+
+### 1. 站点结构
+
+| 页面 | 用途 |
+| --- | --- |
+| `https://uttu.merui.net/profiles/` | 角色总览（内嵌全部角色基础数据） |
+| `https://uttu.merui.net/profiles/{slug}/` | 角色详情：立绘、头像、皮肤、尤提姆、签名 |
+| `https://uttu.merui.net/garments/` | 皮肤（服装）总览，内嵌皮肤 ID / 中英日韩名称 / 分类 |
+| `https://uttu.merui.net/live2d-sandbox/` | 模型沙盒，内嵌可用 Live2D / Spine / Q 版 / 尤提姆模型目录 |
+
+### 2. 图片直链规则
+
+图片托管在 `https://assets.merui.net/{类别}/{资源ID}.webp`，本库用到的类别：
+
+| 类别路径 | 含义 | 本库目录 |
+| --- | --- | --- |
+| `headicon_img` | 全身立绘（透明背景） | `images/illustration/` |
+| `headicon_img_l2d` | Live2D 渲染立绘 | `images/illustration-l2d/` |
+| `headicon_middle` | 半身像 | `images/portrait/` |
+| `headskinicon_small` | 皮肤卡面图（带背景） | `images/skin-card/` |
+| `headicon_small` | 圆形头像 | `images/avatar/` |
+| `chibi` | Q 版立绘 | `images/chibi/` |
+| `udimo` | 尤提姆（宠物）立绘 | `images/udimo/` |
+| `characterskin/live2dbg` | 皮肤 Live2D 展示背景 | `images/background/` |
+| `signature` | 角色签名（按角色 ID，非皮肤 ID） | `signature/` |
+
+### 3. 模型直链规则
+
+模型托管在 `https://model.merui.net/`，共四种：
+
+| 路径 | 类型 | 文件 |
+| --- | --- | --- |
+| `/l2d/{id}/{id}.model3.json` | Live2D（Cubism 4） | `model3.json` + `moc3` + `textures/` + `motions/` + `expressions/` |
+| `/chibi/{id}/{id}.skel` | Q 版 Spine | `.skel` + `.atlas` + 贴图 |
+| `/spine/{id}/{id}.skel` | 全身 Spine 立绘 | `.skel` + `.atlas` + 贴图 |
+| `/udimo/{id}/{id}.skel` | 尤提姆 Spine | `.skel` + `.atlas` + 贴图 |
+
+`{id}` 为 6 位资源 ID，规则为「4 位角色 ID + 2 位皮肤序号」，例如十四行诗默认皮肤 `302301`、皮肤「巡礼颂」`302303`。
+
+站点 `robots.txt` 对普通抓取为 `Allow: /`（`Content-Signal: search=yes, ai-train=no, use=reference`），本库仅作素材整理与引用，未做批量全站抓取。
+
+---
+
+## 二、目录结构
+
+```
+casepet-resourse/
+├── README.md
+├── manifest.json                  # 逐文件清单（角色/皮肤/类别/来源/尺寸/sha256）
+└── characters/
+    ├── sonetto/                   # 十四行诗 Sonetto
+    │   ├── character.json         # 角色元数据、皮肤表、文件列表
+    │   ├── signature/
+    │   │   └── 3023_sonetto.webp
+    │   ├── images/
+    │   │   ├── illustration/      # 302301_default.webp …
+    │   │   ├── illustration-l2d/
+    │   │   ├── portrait/
+    │   │   ├── skin-card/
+    │   │   ├── avatar/
+    │   │   ├── chibi/
+    │   │   ├── udimo/
+    │   │   └── background/
+    │   └── models/
+    │       ├── live2d/302301/     # 302301.model3.json + moc3 + textures/…
+    │       ├── chibi/302301/      # 302301.skel + atlas + webp
+    │       ├── spine/302301/
+    │       └── udimo/302301/
+    ├── regulus/                   # 星锑 Regulus
+    └── apple/                     # APPLe先生 APPLe
+```
+
+模型目录内保持站点原始文件名（`{id}.model3.json`、`{id}.moc3`、`textures/…`），目录名即资源 ID，
+可直接被 casepet 识别，详见「四、与 casepet 对接」。
+
+---
+
+## 三、角色与皮肤清单
+
+### 十四行诗 Sonetto（3023）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 302301 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / Spine 模型 / 尤提姆模型 |
+| 302302 | 洞悉 | Insight Garment | insight | 仅圆形头像（站点未提供其它图） |
+| 302303 | 巡礼颂 | Parade Anthem | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 302304 | 重叠的词句 | Emotion in Tranquility | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+| 302305 | 未登记皮肤 | Unlisted Skin | 站点未登记 | 立绘 / L2D 立绘 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 302306 | 诗的礼赞 | In Praise of Poetry | free | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 星锑 Regulus（3025）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 302501 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 |
+| 302502 | 灼热闪耀之星 | A Flaring Star | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 |
+| 302503 | 狂热分子 | The Fierce Fan | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 |
+| 302504 | 启航！向明日 | Take Off! to the Future | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 302507 | 最强音 | The Greatest Chord | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### APPLe先生 APPLe（3028）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 302801 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Q 版模型 / Spine 模型 / 尤提姆模型 |
+| 302802 | 博学而多汁 | Erudite and Juicy | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Q 版模型 / Spine 模型 |
+| 302803 | 胡士托的回声 | Echoing to Woodstock | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Q 版模型 / Spine 模型 |
+| 302804 | 智慧尽头 | The Fruit of Wisdom | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Q 版模型 / Spine 模型 |
+
+### 模型汇总
+
+| 角色 | Live2D | Q 版 Spine | 全身 Spine | 尤提姆 Spine |
+| --- | --- | --- | --- | --- |
+| 十四行诗 | 5（302301/303/304/305/306） | 5 | 1（302301） | 1（302301） |
+| 星锑 | 2（302504/302507） | 2 | 0 | 1（302504） |
+| APPLe | 0 | 4 | 4 | 1（302801） |
+
+---
+
+## 四、命名规则
+
+1. 目录名、文件名统一小写 ASCII，不使用空格；皮肤 slug 由英文皮肤名转 kebab-case。
+2. 图片：`{皮肤ID}_{皮肤slug}.webp`，例如 `302303_parade-anthem.webp`。
+3. 签名：`{角色ID}_{角色slug}.webp`，例如 `3023_sonetto.webp`。
+4. 模型：完全保留站点原始命名与内部相对路径（`{id}.model3.json`、`{id}.moc3`、`textures/…`、`motions/…`、`expressions/…`），
+   因为 `model3.json` 内部以相对路径引用同名文件，改名会破坏模型。
+5. 所有图片统一为 `.webp`（站点原生格式，保留透明通道）。
+
+---
+
+## 五、与 casepet 对接
+
+casepet 以 `resources/default-models/{模型ID}/` 存放模型，并在 `resources/default-models/manifest.json`
+中登记 `folder / id / name / kind`。本库结构与之一一对应：
+
+| 本库路径 | 复制到 casepet | manifest 中的 folder | kind |
+| --- | --- | --- | --- |
+| `characters/<slug>/models/live2d/{id}` | `resources/default-models/{id}/` | `{id}` | `live2d` |
+| `characters/<slug>/models/chibi/{id}` | `resources/default-models/{id}-q/` | `{id}-q` | `spine` |
+| `characters/<slug>/models/spine/{id}` | `resources/default-models/{id}-spine/` | `{id}-spine` | `spine` |
+| `characters/<slug>/models/udimo/{id}` | `resources/default-models/{id}-uttu/` | `{id}-uttu` | `spine` |
+
+`manifest.json` 的 `casepet_models` 字段已按 casepet 的格式生成好上述条目（`casepet_folder`、
+`casepet_name`、`kind`、`path`），可直接合并进 casepet 的 `resources/default-models/manifest.json`。
+
+另外，casepet 支持直接输入模型 ID 在线导入（`https://model.merui.net/l2d/{id}/{id}.model3.json`），
+例如十四行诗默认皮肤 `302305`（casepet 内置版本）或 `302301`、巡礼颂 `302303`；星锑可用 `302504` / `302507`。
+APPLe 在站点只提供 Spine，不能用 Live2D 在线导入，请复制本库的 Spine 目录。
+
+---
+
+## 六、已做的处理
+
+- **下载**：按角色页与皮肤页收集 ID，再按 CDN 规则逐文件下载；共 411 个文件，全部为站点原始字节。
+- **去重**：按 sha256 对同角色、同类别图片查重，未发现重复图片（0 个）。
+- **裁剪**：对 7 张透明背景图片裁掉全透明边缘（立绘 4 张、半身像 3 张），
+  原尺寸记录在 `manifest.json` 的 `note` 字段；裁剪后使用无损 WebP 重新编码，不影响画面内容。
+- **格式统一**：所有图片统一为 WebP，透明通道保留；模型文件保持原生格式（moc3 / skel / atlas / json / webp）。
+- **命名统一**：见「四、命名规则」。
+- **完整性校验**：脚本核对每个 `model3.json` 引用的 moc3 / 贴图 / 动作 / 表情文件均存在，
+  每个 Spine `atlas` 引用的贴图页均存在（校验结果 0 缺失）。
+
+---
+
+## 七、未获取的素材与原因
+
+| 项目 | 情况 | 原因 |
+| --- | --- | --- |
+| 十四行诗 302305 的名称 | 标记为「未登记皮肤 / Unlisted Skin」 | 站点 `/garments/`、`/profiles/sonetto/` 均未登记该 ID，但立绘、Q 版与 Live2D 模型在 CDN 存在，故保留资源并标注 |
+| 十四行诗 302305 的半身像 / 皮肤卡 / 圆形头像 | 未获取 | `assets.merui.net` 对应路径返回 404 |
+| 十四行诗 302302（洞悉）除头像外的图片 | 未获取 | 站点仅提供 `headicon_small`，无立绘、半身像、皮肤卡、Q 版图 |
+| APPLe 的 Live2D 模型 | 无 | 站点对 APPLe 只提供 Spine 模型（`/spine/3028xx`），无 `/l2d/3028xx` |
+| 星锑 302501/302502/302503 的模型 | 无 | 站点模型目录仅提供 `302504`、`302507` |
+| 星锑的全身 Spine 模型 | 无 | `/spine/3025xx` 全部 404 |
+| 尤提姆模型（302501、302801 之外） | 无 | 站点仅提供 302301、302504、302801 的尤提姆 Spine；302501 只有尤提姆图片 |
+| 静态表情差分图 | 未提供 | 站点不提供表情 PNG，表情以 Live2D `expressions/*.exp3.json` + 对应 `motions` 形式随模型提供，已完整收录 |
+| 道具图标（`data_pic`）、剧情背景（`storybg`）、画廊素材、语音 | 未收录 | 属于道具 / 场景 / 全站资源，超出「角色素材」范围，按要求不抓取无关资源 |
+| 默认皮肤以外的 `live2dbg` 背景 | 部分缺失 | 站点只为部分皮肤提供展示背景，其余无该资源 |
+
+> 未使用任何替代图、占位图或生成素材，缺失项均如实标注。
+
+---
+
+## 八、版权与使用说明
+
+1. 素材原始版权归《重返未来：1999》（Bluepoch）及其权利方所有；本库仅做下载、归类、重命名、裁剪与清单化整理。
+2. 本库**仅供个人学习、研究与本地桌宠使用，禁止任何商业用途、二次售卖或公开再分发**。
+3. 素材来源页面：`https://uttu.merui.net/profiles/{slug}/`、`https://uttu.merui.net/garments/`、
+   `https://uttu.merui.net/live2d-sandbox/`；每个文件的精确来源 URL 记录在 `manifest.json` 中。
+4. 本站为第三方资料站，其内容不代表官方授权；如权利方提出异议，应立即删除相关素材。
+5. 使用本库造成的任何版权纠纷由使用者自行承担，与本库整理者无关。

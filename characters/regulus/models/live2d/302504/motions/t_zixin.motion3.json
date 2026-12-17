@@ -1,0 +1,155 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 2.967,
+    "Fps": 30.0,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "FadeInTime": 1.0,
+    "FadeOutTime": 1.0,
+    "CurveCount": 6,
+    "TotalSegmentCount": 25,
+    "TotalPointCount": 27,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ParamMouthForm",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        0,
+        0,
+        0.517,
+        0,
+        0,
+        1.433,
+        0,
+        0,
+        1.733,
+        -0.191,
+        0,
+        2.033,
+        0,
+        0,
+        2.333,
+        0,
+        0,
+        2.633,
+        -0.191,
+        0,
+        2.933,
+        0,
+        0,
+        2.967,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "Paramkx12",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        0,
+        0,
+        2.967,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "Paramkx34",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        30,
+        0,
+        2.967,
+        30
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "Paramkx56",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        0,
+        0,
+        2.967,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "Paramkx78",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        0,
+        0,
+        2.967,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "ParamMouthOpenY",
+      "FadeInTime": -1.0,
+      "FadeOutTime": -1.0,
+      "Segments": [
+        0,
+        0.245,
+        1,
+        0.117,
+        0.259,
+        0.233,
+        1,
+        0.35,
+        1,
+        0,
+        0.517,
+        0.37,
+        0,
+        0.733,
+        1,
+        0,
+        1.05,
+        0.37,
+        0,
+        1.317,
+        1,
+        0,
+        1.6,
+        0.472,
+        0,
+        1.767,
+        1,
+        0,
+        2.033,
+        0.37,
+        0,
+        2.4,
+        1,
+        0,
+        2.517,
+        0.37,
+        0,
+        2.683,
+        1,
+        0,
+        2.967,
+        0.245
+      ]
+    }
+  ],
+  "UserData": []
+}
