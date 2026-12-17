@@ -1,6 +1,6 @@
-# casepet-resourse
+# Casepet-resourse
 
-[casepet](https://github.com/Fletus-cry/casepet) 的配套角色素材资源库，素材取自游戏资料站
+[Casepet](https://github.com/Fletus-cry/Casepet) 的配套角色素材资源库，素材取自游戏资料站
 [uttu.merui.net](https://uttu.merui.net)，首批收录三名角色：
 
 | 角色 | 英文名 | 角色 ID | 皮肤数 | 文件数 | 体积 |
