@@ -1,0 +1,232 @@
+{
+  "stage": "curate",
+  "agent": "asset-curator",
+  "branch": "assets/batch3-curated",
+  "base_commit": "d3ebf4f1820ebedf99025442ee4eafa1a7190dfa",
+  "upstream_branch": "assets/batch3-fetch",
+  "upstream_head": "820472a85ffa0b677f893e014512c82338f0cefd",
+  "head_commit": "0a553afa727b74a7b63006aefa4c0ab62dff54c1",
+  "generated_at": "2026-12-18T19:29:27+08:00",
+  "characters": [
+    {
+      "slug": "cheng_heguang",
+      "id": "3137",
+      "expected": 163,
+      "produced": 163,
+      "bytes": 35514018,
+      "casepet_models": 7,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/313701.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/313702.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/313702.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/313703.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    },
+    {
+      "slug": "charon",
+      "id": "3128",
+      "expected": 96,
+      "produced": 96,
+      "bytes": 29492905,
+      "casepet_models": 7,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/312801.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/312802.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/312802.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/312803.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    },
+    {
+      "slug": "pavia",
+      "id": "3015",
+      "expected": 42,
+      "produced": 42,
+      "bytes": 13617580,
+      "casepet_models": 7,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/301501.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/301502.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/301502.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/301503.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    },
+    {
+      "slug": "click",
+      "id": "3049",
+      "expected": 80,
+      "produced": 80,
+      "bytes": 12107731,
+      "casepet_models": 5,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/304901.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/304902.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/304902.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    },
+    {
+      "slug": "a_knight",
+      "id": "3007",
+      "expected": 80,
+      "produced": 80,
+      "bytes": 30606381,
+      "casepet_models": 10,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/300701.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/300702.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/300702.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/300731.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    },
+    {
+      "slug": "brimley",
+      "id": "3106",
+      "expected": 76,
+      "produced": 76,
+      "bytes": 19803173,
+      "casepet_models": 7,
+      "missing": [
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/310601.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/310602.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/characterskin/live2dbg/310602.webp",
+          "status": 404
+        },
+        {
+          "url": "https://assets.merui.net/udimo/310604.webp",
+          "status": 404
+        }
+      ],
+      "anomalies": []
+    }
+  ],
+  "totals": {
+    "files": 537,
+    "bytes": 141141788,
+    "manifest_characters": 14,
+    "manifest_skins": 50,
+    "manifest_files": 1512,
+    "manifest_bytes": 372369485,
+    "casepet_models_added": 43,
+    "missing_whitelist": 23
+  },
+  "checks": {
+    "naming_and_layout_s3_2": "PASS",
+    "old_8_characters_untouched": "PASS",
+    "old_manifest_975_entries_untouched": "PASS",
+    "json_parseable_no_bom": "PASS",
+    "manifest_paths_equals_git_ls_files": {
+      "manifest_entries": 537,
+      "git_ls_files": 543,
+      "difference": [
+        "characters/cheng_heguang/character.json",
+        "characters/charon/character.json",
+        "characters/pavia/character.json",
+        "characters/click/character.json",
+        "characters/a_knight/character.json",
+        "characters/brimley/character.json"
+      ],
+      "result": "PASS",
+      "reason": "差集仅为 6 个 character.json，与旧 8 角色一致（character.json 不列入 manifest files[]）"
+    },
+    "character_json_file_count_consistency": "PASS",
+    "webp_dimensions_parsed": {
+      "entries": 127,
+      "failures": 0
+    },
+    "bytes_and_sha256_match_disk": "PASS",
+    "model_integrity": {
+      "live2d": 12,
+      "chibi": 18,
+      "spine": 6,
+      "udimo": 7,
+      "missing_refs": 0
+    },
+    "casepet_models_match_model_dirs": "PASS",
+    "totals_recomputed": "PASS"
+  },
+  "renames": [],
+  "anomalies": [],
+  "notes": [
+    "素材文件字节未做任何改动；仅新增 6 个 character.json 并更新 manifest.json / README.md。",
+    "source_url 全部取自 handoff/fetch-report.json；图片宽高由 WebP 头解析，original_bytes=bytes、note=\"\"。",
+    "提交信息沿用 docs(batch3) 前缀（本阶段仅元数据，无新增素材）；素材提交已在 assets/batch3-fetch 完成。",
+    "README 已为『喀嚓喀嚓』加注与『咔嚓咔嚓』同角色说明。",
+    "head_commit 为包含全部整理产物（6 个 character.json + manifest.json + README.md）的内容提交；本报告随后以独立 docs 提交入库，分支末次 commit 以推送结果为准。",
+    "23 项 404 均为方案 §2.4 白名单内的背景/尤提姆图，不产生占位文件。"
+  ],
+  "delivery": {
+    "pushed": false,
+    "remote": "https://github.com/HBrOcean/Casepet-resourse.git",
+    "reason": "本沙箱缺少 GitHub 凭据（无 credential helper / token / SSH key），git push 报 could not read Username；修复凭据后直接推送该分支即可，无需重建内容。"
+  },
+  "content_verdict": "PASS",
+  "verdict": "BLOCKED"
+}
