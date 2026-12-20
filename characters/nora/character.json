@@ -1,0 +1,71 @@
+{
+  "slug": "nora",
+  "id": "3151",
+  "name_zh": "诺拉",
+  "name_en": "NORA",
+  "source_page": "https://uttu.merui.net/profiles/nora/",
+  "skins": [
+    {
+      "id": "315101",
+      "slug": "default",
+      "zh": "默认",
+      "en": "Default",
+      "category": "default"
+    },
+    {
+      "id": "315102",
+      "slug": "nest-of-love",
+      "zh": "缱绻的心巢",
+      "en": "Nest of Love",
+      "category": "insight"
+    }
+  ],
+  "file_count": 29,
+  "bytes": 13497782,
+  "category_counts": {
+    "signature": 1,
+    "illustration": 2,
+    "illustration-l2d": 2,
+    "portrait": 2,
+    "skin-card": 2,
+    "avatar": 2,
+    "chibi": 2,
+    "udimo": 1,
+    "background": 0,
+    "live2d-model": 0,
+    "chibi-model": 6,
+    "spine-model": 6,
+    "udimo-model": 3
+  },
+  "files": [
+    "characters/nora/signature/3151_nora.webp",
+    "characters/nora/images/illustration/315101_default.webp",
+    "characters/nora/images/illustration-l2d/315101_default.webp",
+    "characters/nora/images/portrait/315101_default.webp",
+    "characters/nora/images/skin-card/315101_default.webp",
+    "characters/nora/images/avatar/315101_default.webp",
+    "characters/nora/images/chibi/315101_default.webp",
+    "characters/nora/images/udimo/315101_default.webp",
+    "characters/nora/images/illustration/315102_nest-of-love.webp",
+    "characters/nora/images/illustration-l2d/315102_nest-of-love.webp",
+    "characters/nora/images/portrait/315102_nest-of-love.webp",
+    "characters/nora/images/skin-card/315102_nest-of-love.webp",
+    "characters/nora/images/avatar/315102_nest-of-love.webp",
+    "characters/nora/images/chibi/315102_nest-of-love.webp",
+    "characters/nora/models/chibi/315101/315101.atlas",
+    "characters/nora/models/chibi/315101/315101.skel",
+    "characters/nora/models/chibi/315101/315101.webp",
+    "characters/nora/models/chibi/315102/315102.atlas",
+    "characters/nora/models/chibi/315102/315102.skel",
+    "characters/nora/models/chibi/315102/315102.webp",
+    "characters/nora/models/spine/315101/315101.atlas",
+    "characters/nora/models/spine/315101/315101.skel",
+    "characters/nora/models/spine/315101/315101.webp",
+    "characters/nora/models/spine/315102/315102.atlas",
+    "characters/nora/models/spine/315102/315102.skel",
+    "characters/nora/models/spine/315102/315102.webp",
+    "characters/nora/models/udimo/315101/315101.atlas",
+    "characters/nora/models/udimo/315101/315101.skel",
+    "characters/nora/models/udimo/315101/315101.webp"
+  ]
+}
