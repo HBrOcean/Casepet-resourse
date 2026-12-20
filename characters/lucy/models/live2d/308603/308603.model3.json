@@ -1,0 +1,353 @@
+{
+  "Version": 3,
+  "Name": "v2a8_308603_lx",
+  "FileReferences": {
+    "Moc": "308603.moc3",
+    "Textures": [
+      "textures/308603_lx_00.webp",
+      "textures/308603_lx_01.webp",
+      "textures/308603_lx_bloom_00.webp",
+      "textures/308603_lx_bloom_01.webp",
+      "textures/308603_lx_mask_manual.webp",
+      "textures/object_04232_dzx.webp",
+      "textures/object_04242_dzx.webp",
+      "textures/object_4141_dzx.webp",
+      "textures/object_41410_dzx.webp",
+      "textures/object_41411_dzx.webp",
+      "textures/object_41412_dzx.webp",
+      "textures/object_41413_dzx.webp",
+      "textures/object_4142_dzx.webp",
+      "textures/object_4143_dzx.webp",
+      "textures/object_4144_dzx.webp",
+      "textures/object_4145_dzx.webp",
+      "textures/object_4146_dzx.webp",
+      "textures/object_4148_dzx.webp"
+    ],
+    "DisplayInfo": null,
+    "Physics": null,
+    "Motions": {
+      "b_baoxiong": [
+        {
+          "File": "motions/b_baoxiong.motion3.json"
+        }
+      ],
+      "b_baoxiong1": [
+        {
+          "File": "motions/b_baoxiong1.motion3.json"
+        }
+      ],
+      "b_daimianju": [
+        {
+          "File": "motions/b_daimianju.motion3.json"
+        }
+      ],
+      "b_dianliang": [
+        {
+          "File": "motions/b_dianliang.motion3.json"
+        }
+      ],
+      "b_dianliang1": [
+        {
+          "File": "motions/b_dianliang1.motion3.json"
+        }
+      ],
+      "b_diantou": [
+        {
+          "File": "motions/b_diantou.motion3.json"
+        }
+      ],
+      "b_diantou1": [
+        {
+          "File": "motions/b_diantou1.motion3.json"
+        }
+      ],
+      "b_dongxi": [
+        {
+          "File": "motions/b_dongxi.motion3.json"
+        }
+      ],
+      "b_dongxi1": [
+        {
+          "File": "motions/b_dongxi1.motion3.json"
+        }
+      ],
+      "b_idle": [
+        {
+          "File": "motions/b_idle.motion3.json"
+        }
+      ],
+      "b_idle1": [
+        {
+          "File": "motions/b_idle1.motion3.json"
+        }
+      ],
+      "b_jiaohu_end1": [
+        {
+          "File": "motions/b_jiaohu_end1.motion3.json"
+        }
+      ],
+      "b_jiaohu_end11": [
+        {
+          "File": "motions/b_jiaohu_end11.motion3.json"
+        }
+      ],
+      "b_jiaohu_end2": [
+        {
+          "File": "motions/b_jiaohu_end2.motion3.json"
+        }
+      ],
+      "b_jiaohu_end21": [
+        {
+          "File": "motions/b_jiaohu_end21.motion3.json"
+        }
+      ],
+      "b_jiaohu_loop": [
+        {
+          "File": "motions/b_jiaohu_loop.motion3.json"
+        }
+      ],
+      "b_jiaohu_loop1": [
+        {
+          "File": "motions/b_jiaohu_loop1.motion3.json"
+        }
+      ],
+      "b_jiaohu_start": [
+        {
+          "File": "motions/b_jiaohu_start.motion3.json"
+        }
+      ],
+      "b_jiaohu_start1": [
+        {
+          "File": "motions/b_jiaohu_start1.motion3.json"
+        }
+      ],
+      "b_jiaowo": [
+        {
+          "File": "motions/b_jiaowo.motion3.json"
+        }
+      ],
+      "b_jiaowo1": [
+        {
+          "File": "motions/b_jiaowo1.motion3.json"
+        }
+      ],
+      "b_qipan": [
+        {
+          "File": "motions/b_qipan.motion3.json"
+        }
+      ],
+      "b_qipan1": [
+        {
+          "File": "motions/b_qipan1.motion3.json"
+        }
+      ],
+      "b_quxiao": [
+        {
+          "File": "motions/b_quxiao.motion3.json"
+        }
+      ],
+      "b_ruchang": [
+        {
+          "File": "motions/b_ruchang.motion3.json"
+        }
+      ],
+      "b_sikao": [
+        {
+          "File": "motions/b_sikao.motion3.json"
+        }
+      ],
+      "b_sikao_a": [
+        {
+          "File": "motions/b_sikao_a.motion3.json"
+        }
+      ],
+      "b_sikao_a1": [
+        {
+          "File": "motions/b_sikao_a1.motion3.json"
+        }
+      ],
+      "b_sikao_b": [
+        {
+          "File": "motions/b_sikao_b.motion3.json"
+        }
+      ],
+      "b_sikao_b1": [
+        {
+          "File": "motions/b_sikao_b1.motion3.json"
+        }
+      ],
+      "b_sikao_c": [
+        {
+          "File": "motions/b_sikao_c.motion3.json"
+        }
+      ],
+      "b_sikao_c1": [
+        {
+          "File": "motions/b_sikao_c1.motion3.json"
+        }
+      ],
+      "b_sikao1": [
+        {
+          "File": "motions/b_sikao1.motion3.json"
+        }
+      ],
+      "b_taishou": [
+        {
+          "File": "motions/b_taishou.motion3.json"
+        }
+      ],
+      "b_taishou1": [
+        {
+          "File": "motions/b_taishou1.motion3.json"
+        }
+      ],
+      "b_yaoqing": [
+        {
+          "File": "motions/b_yaoqing.motion3.json"
+        }
+      ],
+      "b_yaoqing_xunhuan": [
+        {
+          "File": "motions/b_yaoqing_xunhuan.motion3.json"
+        }
+      ],
+      "b_yaotou": [
+        {
+          "File": "motions/b_yaotou.motion3.json"
+        }
+      ],
+      "b_yaotou1": [
+        {
+          "File": "motions/b_yaotou1.motion3.json"
+        }
+      ],
+      "b_zhaimianju": [
+        {
+          "File": "motions/b_zhaimianju.motion3.json"
+        }
+      ],
+      "b_zhiqi": [
+        {
+          "File": "motions/b_zhiqi.motion3.json"
+        }
+      ],
+      "b_zhiqi1": [
+        {
+          "File": "motions/b_zhiqi1.motion3.json"
+        }
+      ],
+      "t_biyan": [
+        {
+          "File": "motions/t_biyan.motion3.json"
+        }
+      ],
+      "t_biyan_bizui": [
+        {
+          "File": "motions/t_biyan_bizui.motion3.json"
+        }
+      ],
+      "t_bizui": [
+        {
+          "File": "motions/t_bizui.motion3.json"
+        }
+      ],
+      "t_chijing": [
+        {
+          "File": "motions/t_chijing.motion3.json"
+        }
+      ],
+      "t_chijing_bizui": [
+        {
+          "File": "motions/t_chijing_bizui.motion3.json"
+        }
+      ],
+      "t_congrong": [
+        {
+          "File": "motions/t_congrong.motion3.json"
+        }
+      ],
+      "t_congrong_bizui": [
+        {
+          "File": "motions/t_congrong_bizui.motion3.json"
+        }
+      ],
+      "t_idle": [
+        {
+          "File": "motions/t_idle.motion3.json"
+        }
+      ],
+      "t_weixiao": [
+        {
+          "File": "motions/t_weixiao.motion3.json"
+        }
+      ],
+      "t_weixiao_bizui": [
+        {
+          "File": "motions/t_weixiao_bizui.motion3.json"
+        }
+      ],
+      "t_weiyan": [
+        {
+          "File": "motions/t_weiyan.motion3.json"
+        }
+      ],
+      "t_weiyan_bizui": [
+        {
+          "File": "motions/t_weiyan_bizui.motion3.json"
+        }
+      ],
+      "t_yansu": [
+        {
+          "File": "motions/t_yansu.motion3.json"
+        }
+      ],
+      "t_yansu_bizui": [
+        {
+          "File": "motions/t_yansu_bizui.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "e_weiyan",
+        "File": "expressions/e_weiyan.exp3.json"
+      },
+      {
+        "Name": "e_yansu",
+        "File": "expressions/e_yansu.exp3.json"
+      },
+      {
+        "Name": "e_weixiao",
+        "File": "expressions/e_weixiao.exp3.json"
+      },
+      {
+        "Name": "e_idle",
+        "File": "expressions/e_idle.exp3.json"
+      },
+      {
+        "Name": "e_congrong",
+        "File": "expressions/e_congrong.exp3.json"
+      },
+      {
+        "Name": "e_chijing",
+        "File": "expressions/e_chijing.exp3.json"
+      },
+      {
+        "Name": "e_biyan",
+        "File": "expressions/e_biyan.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}
