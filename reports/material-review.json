@@ -1,0 +1,1611 @@
+{
+  "report": "Casepet 素材资源库 · 第五批（20 角色 / 86 皮肤）素材整理与独立检查",
+  "generated_at": "2026-12-23T00:38:52+08:00",
+  "scope": {
+    "repo": "/home/trae/casepet-batch5/repo",
+    "branch": "feat/batch5-20chars",
+    "head": "5ef35c5e79fb214b4454908baed33ed771b0c8e1",
+    "baseline_commit": "9543bd1ef0eedea1b5c7adae46830564d0c3b594",
+    "characters_total": 42,
+    "old_characters": 22,
+    "new_characters": 20,
+    "new_skins": 86,
+    "plans": [
+      "/home/trae/casepet-batch5/plans/batch5-expansion-plan.md",
+      "/home/trae/casepet-batch5/plans/batch5-candidates.json"
+    ],
+    "fetch_report": "/home/trae/casepet-batch5/reports/fetch-report.json"
+  },
+  "verdict": {
+    "overall": "pass_with_fixes",
+    "summary": "20 个新增角色、86 套皮肤与 candidates 一一对应；A–E 全部通过；1 项清单元数据错误已修复（340 条）；无失真/占位/HTML 落盘；缺失项与抓取报告 404×3 完全一致。",
+    "pass_characters": 20,
+    "fail_characters": [],
+    "pass_skins": 86,
+    "fail_skins": [],
+    "fixed_by_material_curator": 1,
+    "needs_engineer": 2,
+    "needs_web_refetch": 0,
+    "site_missing_kinds": 4
+  },
+  "release_numbers": {
+    "asset_files": 4616,
+    "asset_bytes": 1106795918,
+    "asset_gib": 1.031,
+    "character_json_files": 20,
+    "all_files": 4636,
+    "all_bytes": 1107170296,
+    "manifest_totals": {
+      "characters": 42,
+      "files": 7120,
+      "bytes": 1730490603
+    },
+    "live2d_models": 86,
+    "chibi_spine": 86,
+    "full_spine": 1,
+    "udimo_spine": 38,
+    "backgrounds": 46,
+    "image_files": 600,
+    "signature_files": 20,
+    "image_bytes": 289966916
+  },
+  "checks": {
+    "structure": {
+      "dirs": {
+        "total": 42,
+        "old": 22,
+        "new": 20,
+        "extra": []
+      },
+      "naming": {
+        "skins": 86,
+        "image_files": 600,
+        "signature_files": 20,
+        "filename_pattern_mismatch": 0,
+        "skin_id_mismatch": 0,
+        "skin_slug_mismatch": 0
+      },
+      "schema": {
+        "character_json_keys_same_as_old": true,
+        "skins_match_candidates": 86
+      },
+      "notes": "目录 slug、数字 slug（37/6）、an-an_lee 连字符+下划线均与站点一致；无多余目录、无空目录、无 .DS_Store 类垃圾文件"
+    },
+    "A_live2d": {
+      "skins": 86,
+      "model3_parsed": 86,
+      "version_ok": 86,
+      "moc3_magic_and_version_ok": 86,
+      "cubism_versions": {
+        "3": 86
+      },
+      "references": 3449,
+      "references_resolved": 3449,
+      "textures": 340,
+      "textures_decoded": 340,
+      "motions_parsed": 2446,
+      "expressions_parsed": 663,
+      "unreferenced_files": 0,
+      "zero_byte": 0,
+      "note": "references 为 model3 内除 Moc 外的引用；再加 86 个 Moc 共 3535 条引用全部命中"
+    },
+    "B_spine": {
+      "dirs": 125,
+      "chibi_dirs": 86,
+      "udimo_dirs": 38,
+      "full_spine_dirs": 1,
+      "skel_ok": 125,
+      "atlas_ok": 125,
+      "atlas_pages": 125,
+      "pages_present": 125,
+      "atlas_size_vs_pixels": "125/125 一致"
+    },
+    "C_images": {
+      "files": 600,
+      "decoded": 600,
+      "html_detected": 0,
+      "zero_byte": 0,
+      "duplicate_sha_within_character": 0,
+      "cross_character_duplicate_groups": 26,
+      "cross_character_note": "26 组均为站点原始通用资源（glow/mask 贴图、4×4 空白 bloom、通用 exp3），旧 22 角色同现象，非串图",
+      "size_anomalies": "无 0 字节；最小 3,010 B（tooth_fairy 尤提姆精灵图，已目视确认）；7 个 moc3 >8 MiB"
+    },
+    "D_manifest": {
+      "character_json_files_match": 20,
+      "category_counts_sum_ok": 20,
+      "bytes_match": 20,
+      "manifest_union_ok": true,
+      "manifest_duplicate_paths": 0,
+      "manifest_entry_fields_ok": true,
+      "totals_ok": true,
+      "casepet_models_new": 211,
+      "casepet_models_expected": 211,
+      "old_entries_untouched": true
+    },
+    "E_global": {
+      "old_dirs_unchanged": "22/22",
+      "old_tree_sha_match": true,
+      "changed_outside_scope": [],
+      "slug_duplicates": [],
+      "resource_id_overlap": [],
+      "readme_changed": false,
+      "live2d_and_chibi_coverage": "86/86 皮肤均有 Live2D 与 Q 版 Spine"
+    }
+  },
+  "characters": {
+    "37": {
+      "id": 3066,
+      "name_zh": "37",
+      "name_en": "37",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 258,
+      "bytes": 94792484,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 2,
+      "images": 35,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "6": {
+      "id": 3079,
+      "name_zh": "6",
+      "name_en": "6",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 238,
+      "bytes": 55354783,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 3,
+      "images": 36,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "tooth_fairy": {
+      "id": 3053,
+      "name_zh": "牙仙",
+      "name_en": "Tooth Fairy",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 353,
+      "bytes": 71280621,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 3,
+      "images": 36,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "voyager": {
+      "id": 3048,
+      "name_zh": "远旅",
+      "name_en": "Voyager",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 457,
+      "bytes": 112306398,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 2,
+      "images": 35,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "kakania": {
+      "id": 3080,
+      "name_zh": "卡卡尼亚",
+      "name_en": "Kakania",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 257,
+      "bytes": 50452566,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 2,
+      "images": 35,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "kiperina": {
+      "id": 3117,
+      "name_zh": "库珀花环",
+      "name_en": "Kiperina",
+      "skins": 5,
+      "skins_passed": 5,
+      "file_count": 236,
+      "bytes": 55319703,
+      "live2d": 5,
+      "chibi": 5,
+      "spine": 0,
+      "udimo": 2,
+      "images": 35,
+      "backgrounds": 3,
+      "status": "pass"
+    },
+    "lilya": {
+      "id": 3004,
+      "name_zh": "红弩箭",
+      "name_en": "Lilya",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 198,
+      "bytes": 40527600,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 1,
+      "udimo": 2,
+      "images": 28,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "an-an_lee": {
+      "id": 3039,
+      "name_zh": "泥鯭的士",
+      "name_en": "An-an Lee",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 190,
+      "bytes": 43831234,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "matilda": {
+      "id": 3041,
+      "name_zh": "玛蒂尔达",
+      "name_en": "Matilda",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 221,
+      "bytes": 36749111,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "tennant": {
+      "id": 3043,
+      "name_zh": "坦南特",
+      "name_en": "Tennant",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 171,
+      "bytes": 33481690,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "medicine_pocket": {
+      "id": 3047,
+      "name_zh": "兔毛手袋",
+      "name_en": "Medicine Pocket",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 198,
+      "bytes": 39075916,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "eternity": {
+      "id": 3051,
+      "name_zh": "温妮弗雷德",
+      "name_en": "Eternity",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 190,
+      "bytes": 51262492,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "jessica": {
+      "id": 3056,
+      "name_zh": "洁西卡",
+      "name_en": "Jessica",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 190,
+      "bytes": 44585615,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 2,
+      "images": 28,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "melania": {
+      "id": 3062,
+      "name_zh": "梅兰妮",
+      "name_en": "Melania",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 205,
+      "bytes": 42978963,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "marcus": {
+      "id": 3065,
+      "name_zh": "马库斯",
+      "name_en": "Marcus",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 195,
+      "bytes": 51081888,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 3,
+      "images": 29,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "spathodea": {
+      "id": 3073,
+      "name_zh": "可燃点",
+      "name_en": "Spathodea",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 204,
+      "bytes": 63912268,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 2,
+      "images": 28,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "isolde": {
+      "id": 3081,
+      "name_zh": "伊索尔德",
+      "name_en": "Isolde",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 224,
+      "bytes": 52105587,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 3,
+      "images": 29,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "vila": {
+      "id": 3087,
+      "name_zh": "维拉",
+      "name_en": "Vila",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 232,
+      "bytes": 67884692,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 3,
+      "images": 29,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "semmelweis": {
+      "id": 3088,
+      "name_zh": "塞梅尔维斯",
+      "name_en": "Semmelweis",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 209,
+      "bytes": 51274201,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 1,
+      "images": 27,
+      "backgrounds": 2,
+      "status": "pass"
+    },
+    "mercuria": {
+      "id": 3095,
+      "name_zh": "环状水星",
+      "name_en": "Mercuria",
+      "skins": 4,
+      "skins_passed": 4,
+      "file_count": 190,
+      "bytes": 48538106,
+      "live2d": 4,
+      "chibi": 4,
+      "spine": 0,
+      "udimo": 2,
+      "images": 28,
+      "backgrounds": 2,
+      "status": "pass"
+    }
+  },
+  "skins": {
+    "37/306601": {
+      "slug": "37",
+      "skin": "306601",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "37/306602": {
+      "slug": "37",
+      "skin": "306602",
+      "name": "A Prime Number",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "37/306603": {
+      "slug": "37",
+      "skin": "306603",
+      "name": "Happy Bird Catcher",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "37/306604": {
+      "slug": "37",
+      "skin": "306604",
+      "name": "Down in the Grotto",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "37/306605": {
+      "slug": "37",
+      "skin": "306605",
+      "name": "A Gift of Nourishment",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "6/307901": {
+      "slug": "6",
+      "skin": "307901",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "6/307902": {
+      "slug": "6",
+      "skin": "307902",
+      "name": "The Perfect Number",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "6/307903": {
+      "slug": "6",
+      "skin": "307903",
+      "name": "Time and Location",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "6/307904": {
+      "slug": "6",
+      "skin": "307904",
+      "name": "By the Razed Polis",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "6/307905": {
+      "slug": "6",
+      "skin": "307905",
+      "name": "A Hymn to Seclusion",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tooth_fairy/305301": {
+      "slug": "tooth_fairy",
+      "skin": "305301",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tooth_fairy/305302": {
+      "slug": "tooth_fairy",
+      "skin": "305302",
+      "name": "\"Sweet Dream\"",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tooth_fairy/305303": {
+      "slug": "tooth_fairy",
+      "skin": "305303",
+      "name": "Ace Through the Bagel",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tooth_fairy/305304": {
+      "slug": "tooth_fairy",
+      "skin": "305304",
+      "name": "Fairies Dancing at Dawn",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tooth_fairy/305305": {
+      "slug": "tooth_fairy",
+      "skin": "305305",
+      "name": "The Woven Legend",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "voyager/304801": {
+      "slug": "voyager",
+      "skin": "304801",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "voyager/304802": {
+      "slug": "voyager",
+      "skin": "304802",
+      "name": "A Wordless Letter",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "voyager/304803": {
+      "slug": "voyager",
+      "skin": "304803",
+      "name": "New Journey",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "voyager/304804": {
+      "slug": "voyager",
+      "skin": "304804",
+      "name": "Choir of the Stars",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "voyager/304805": {
+      "slug": "voyager",
+      "skin": "304805",
+      "name": "With the Surge of the Cosmic Tide",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kakania/308001": {
+      "slug": "kakania",
+      "skin": "308001",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kakania/308002": {
+      "slug": "kakania",
+      "skin": "308002",
+      "name": "Reflections Within Reflections",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kakania/308003": {
+      "slug": "kakania",
+      "skin": "308003",
+      "name": "Seminars on Serenity",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kakania/308004": {
+      "slug": "kakania",
+      "skin": "308004",
+      "name": "Guardian of the Broken",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kakania/308005": {
+      "slug": "kakania",
+      "skin": "308005",
+      "name": "The Gourmet Counselor",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kiperina/311701": {
+      "slug": "kiperina",
+      "skin": "311701",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kiperina/311702": {
+      "slug": "kiperina",
+      "skin": "311702",
+      "name": "A Box of Marbles",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kiperina/311703": {
+      "slug": "kiperina",
+      "skin": "311703",
+      "name": "The Universe in the Rook's Shell",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kiperina/311704": {
+      "slug": "kiperina",
+      "skin": "311704",
+      "name": "A Utopia in Painted Glass",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "kiperina/311705": {
+      "slug": "kiperina",
+      "skin": "311705",
+      "name": "Star Shepherdess",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "lilya/300401": {
+      "slug": "lilya",
+      "skin": "300401",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "lilya/300402": {
+      "slug": "lilya",
+      "skin": "300402",
+      "name": "Barents Sea Witch",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "lilya/300403": {
+      "slug": "lilya",
+      "skin": "300403",
+      "name": "The Art of Destreza",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "lilya/300404": {
+      "slug": "lilya",
+      "skin": "300404",
+      "name": "Justice Cannot Be Delayed",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "an-an_lee/303901": {
+      "slug": "an-an_lee",
+      "skin": "303901",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "an-an_lee/303902": {
+      "slug": "an-an_lee",
+      "skin": "303902",
+      "name": "Ghost Predator of HK",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "an-an_lee/303903": {
+      "slug": "an-an_lee",
+      "skin": "303903",
+      "name": "Between Clouds and Pine Trees",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "an-an_lee/303904": {
+      "slug": "an-an_lee",
+      "skin": "303904",
+      "name": "Symbiotic Lee-ly",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "matilda/304101": {
+      "slug": "matilda",
+      "skin": "304101",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "matilda/304102": {
+      "slug": "matilda",
+      "skin": "304102",
+      "name": "Chef de Madame",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "matilda/304103": {
+      "slug": "matilda",
+      "skin": "304103",
+      "name": "The Genius's Holiday",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "matilda/304104": {
+      "slug": "matilda",
+      "skin": "304104",
+      "name": "The Great Taste Investigator",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tennant/304301": {
+      "slug": "tennant",
+      "skin": "304301",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tennant/304302": {
+      "slug": "tennant",
+      "skin": "304302",
+      "name": "Gent Cullinan",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tennant/304303": {
+      "slug": "tennant",
+      "skin": "304303",
+      "name": "Roaming in Delhi",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "tennant/304304": {
+      "slug": "tennant",
+      "skin": "304304",
+      "name": "Dueling Connoisseurs",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "medicine_pocket/304701": {
+      "slug": "medicine_pocket",
+      "skin": "304701",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "medicine_pocket/304702": {
+      "slug": "medicine_pocket",
+      "skin": "304702",
+      "name": "Beware of Dog",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "medicine_pocket/304703": {
+      "slug": "medicine_pocket",
+      "skin": "304703",
+      "name": "The Cosmos Photographer",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "medicine_pocket/304704": {
+      "slug": "medicine_pocket",
+      "skin": "304704",
+      "name": "Forever Is Too Short",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "eternity/305101": {
+      "slug": "eternity",
+      "skin": "305101",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "eternity/305102": {
+      "slug": "eternity",
+      "skin": "305102",
+      "name": "Lady of the Evernight",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "eternity/305103": {
+      "slug": "eternity",
+      "skin": "305103",
+      "name": "A Visit to the Arctic",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "eternity/305104": {
+      "slug": "eternity",
+      "skin": "305104",
+      "name": "The Golden Nurturer",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "jessica/305601": {
+      "slug": "jessica",
+      "skin": "305601",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "jessica/305602": {
+      "slug": "jessica",
+      "skin": "305602",
+      "name": "Hide and Seek",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "jessica/305603": {
+      "slug": "jessica",
+      "skin": "305603",
+      "name": "Voyage from Your Bed",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "jessica/305604": {
+      "slug": "jessica",
+      "skin": "305604",
+      "name": "The Sound of Paradise",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "melania/306201": {
+      "slug": "melania",
+      "skin": "306201",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "melania/306202": {
+      "slug": "melania",
+      "skin": "306202",
+      "name": "The Ramirez Style",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "melania/306203": {
+      "slug": "melania",
+      "skin": "306203",
+      "name": "A Peaceful Night",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "melania/306204": {
+      "slug": "melania",
+      "skin": "306204",
+      "name": "Red and White",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "marcus/306501": {
+      "slug": "marcus",
+      "skin": "306501",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "marcus/306502": {
+      "slug": "marcus",
+      "skin": "306502",
+      "name": "A Returning Wind",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "marcus/306503": {
+      "slug": "marcus",
+      "skin": "306503",
+      "name": "On the White Sand",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "marcus/306504": {
+      "slug": "marcus",
+      "skin": "306504",
+      "name": "To the Gates of the Underworld",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "spathodea/307301": {
+      "slug": "spathodea",
+      "skin": "307301",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "spathodea/307302": {
+      "slug": "spathodea",
+      "skin": "307302",
+      "name": "Sparrow, Hummingbird, Flower",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "spathodea/307303": {
+      "slug": "spathodea",
+      "skin": "307303",
+      "name": "Onwards, To Victory!",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "spathodea/307304": {
+      "slug": "spathodea",
+      "skin": "307304",
+      "name": "Fire Lotus",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "isolde/308101": {
+      "slug": "isolde",
+      "skin": "308101",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "isolde/308102": {
+      "slug": "isolde",
+      "skin": "308102",
+      "name": "Polyphony",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "isolde/308103": {
+      "slug": "isolde",
+      "skin": "308103",
+      "name": "And All That Jazz",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "isolde/308104": {
+      "slug": "isolde",
+      "skin": "308104",
+      "name": "The Last Fluttering Beat",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "vila/308701": {
+      "slug": "vila",
+      "skin": "308701",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "vila/308702": {
+      "slug": "vila",
+      "skin": "308702",
+      "name": "Towards the Ideal Life",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "vila/308703": {
+      "slug": "vila",
+      "skin": "308703",
+      "name": "By the Painted City",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "vila/308704": {
+      "slug": "vila",
+      "skin": "308704",
+      "name": "Daughter of the Wine-Dark Sea",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "semmelweis/308801": {
+      "slug": "semmelweis",
+      "skin": "308801",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "semmelweis/308802": {
+      "slug": "semmelweis",
+      "skin": "308802",
+      "name": "The Mirror",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "semmelweis/308803": {
+      "slug": "semmelweis",
+      "skin": "308803",
+      "name": "A Knock on the Door",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "semmelweis/308804": {
+      "slug": "semmelweis",
+      "skin": "308804",
+      "name": "The Wax and Wane of the Heart",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "mercuria/309501": {
+      "slug": "mercuria",
+      "skin": "309501",
+      "name": "Default",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "mercuria/309502": {
+      "slug": "mercuria",
+      "skin": "309502",
+      "name": "The Universe Holds Its Breath",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "mercuria/309503": {
+      "slug": "mercuria",
+      "skin": "309503",
+      "name": "Midnight Mistmancer",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    },
+    "mercuria/309504": {
+      "slug": "mercuria",
+      "skin": "309504",
+      "name": "The Nightmare's Carol",
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "notes": []
+    }
+  },
+  "spot_check": {
+    "live_assets_sampled": 12,
+    "live_assets_http_200": 12,
+    "content_hash_matches": 2,
+    "content_hash_note": "304101 头像与 300401 全身 Spine 骨架重新下载后 sha256 与本地完全一致，确认本地为站点原始字节",
+    "missing_urls_reprobed": 6,
+    "missing_urls_still_404": 6,
+    "missing_reprobe_note": "306601 背景、306602 背景、306602/306603 尤提姆立绘、306601/306602 全身 Spine 骨架复核仍为 404"
+  },
+  "missing": {
+    "unique_urls": 354,
+    "all_404_x3": true,
+    "by_kind": {
+      "images/background": 40,
+      "images/udimo": 48,
+      "models/spine": 170,
+      "models/udimo": 96
+    },
+    "by_dir": {
+      "models/spine": 170,
+      "models/udimo": 96
+    },
+    "attempts_distribution": {
+      "6": 21,
+      "3": 333
+    },
+    "probe_passes_distribution": {
+      "2": 21,
+      "1": 333
+    },
+    "all_codes_are_404_x3": true,
+    "non_404_records": [],
+    "dirs_absent": {
+      "images_background": 40,
+      "images_udimo": 48,
+      "models_spine": 85,
+      "models_udimo": 48
+    },
+    "disk_present": {
+      "images_background": 46,
+      "images_udimo": 38,
+      "models_spine": 1,
+      "models_udimo": 38
+    },
+    "placeholders_written": 0,
+    "missing_but_on_disk": [],
+    "unmapped": []
+  },
+  "missing_by_character": {
+    "37": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 5,
+      "udimo_model": 3
+    },
+    "6": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 5,
+      "udimo_model": 2
+    },
+    "tooth_fairy": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 5,
+      "udimo_model": 2
+    },
+    "voyager": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 5,
+      "udimo_model": 3
+    },
+    "kakania": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 5,
+      "udimo_model": 3
+    },
+    "kiperina": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 5,
+      "udimo_model": 3
+    },
+    "lilya": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 3,
+      "udimo_model": 2
+    },
+    "an-an_lee": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "matilda": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "tennant": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "medicine_pocket": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "eternity": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "jessica": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 4,
+      "udimo_model": 2
+    },
+    "melania": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "marcus": {
+      "bg": 2,
+      "udimo_img": 1,
+      "spine": 4,
+      "udimo_model": 1
+    },
+    "spathodea": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 4,
+      "udimo_model": 2
+    },
+    "isolde": {
+      "bg": 2,
+      "udimo_img": 1,
+      "spine": 4,
+      "udimo_model": 1
+    },
+    "vila": {
+      "bg": 2,
+      "udimo_img": 1,
+      "spine": 4,
+      "udimo_model": 1
+    },
+    "semmelweis": {
+      "bg": 2,
+      "udimo_img": 3,
+      "spine": 4,
+      "udimo_model": 3
+    },
+    "mercuria": {
+      "bg": 2,
+      "udimo_img": 2,
+      "spine": 4,
+      "udimo_model": 2
+    }
+  },
+  "workspace_changes": {
+    "files_changed": [
+      "manifest.json"
+    ],
+    "insertions": 340,
+    "deletions": 340,
+    "commits": 0,
+    "pushes": 0,
+    "tags": 0,
+    "untouched": [
+      "README.md",
+      "characters/<旧22目录>"
+    ],
+    "note": "仅修正清单元数据；未提交、未推送、未打 tag；工作区其余文件与 HEAD 一致"
+  },
+  "issues": {
+    "fixed": [
+      {
+        "code": "M1-ROLE",
+        "level": "fixed",
+        "scope": "manifest.json",
+        "detail": "第五批 live2d 贴图条目 role 误标为「spine 贴图」（旧 22 角色与同批 chibi/spine/udimo 贴图均为「spine 贴图」，唯独 live2d 应为「贴图」），已逐条改为旧角色一致的「贴图」；文件字节、sha256、路径、skin 均未变动",
+        "before": "spine 贴图",
+        "after": "贴图",
+        "count": 340,
+        "affected": "20 角色 / 86 皮肤 的 models/live2d/*/textures/*.webp",
+        "sample": [
+          "characters/37/models/live2d/306601/textures/306601_37_00.webp",
+          "characters/voyager/models/live2d/304801/textures/304801_vgr_bloom_00.webp",
+          "characters/vila/models/live2d/308704/textures/308704_wl_mask_manual.webp"
+        ]
+      }
+    ],
+    "needs_engineer": [
+      {
+        "code": "README-STALE",
+        "detail": "README.md 未更新（22 角色口径，缺第五批 20 角色/86 皮肤清单与合计）；任务禁止改 README"
+      },
+      {
+        "code": "ORDER",
+        "detail": "files 排序风格与旧批不同（非功能性，建议保持现状或后续统一）"
+      }
+    ],
+    "needs_web_refetch": [],
+    "site_missing": [
+      {
+        "kind": "images/background",
+        "urls": 40,
+        "dirs": 40,
+        "detail": "20 个默认皮肤全部无展示背景，另 20 个皮肤无"
+      },
+      {
+        "kind": "images/udimo",
+        "urls": 48,
+        "dirs": 48,
+        "detail": "仅 38 个皮肤提供尤提姆立绘"
+      },
+      {
+        "kind": "models/spine",
+        "urls": 170,
+        "dirs": 85,
+        "detail": "仅 300401 提供全身 Spine，其余 85 皮肤无 .skel/.atlas"
+      },
+      {
+        "kind": "models/udimo",
+        "urls": 96,
+        "dirs": 48,
+        "detail": "仅 38 个皮肤提供尤提姆 Spine"
+      }
+    ],
+    "observations": [
+      {
+        "level": "info",
+        "code": "SIZE-BIG",
+        "detail": "7 个 moc3 > 8 MiB，最大 16.0 MiB；仍远低于 GitHub 100 MB 单文件上限",
+        "items": [
+          "characters/voyager/models/live2d/304801/304801.moc3",
+          "characters/37/models/live2d/306601/306601.moc3",
+          "characters/voyager/models/live2d/304802/304802.moc3",
+          "characters/37/models/live2d/306604/306604.moc3",
+          "characters/spathodea/models/live2d/307304/307304.moc3",
+          "characters/vila/models/live2d/308704/308704.moc3",
+          "characters/marcus/models/live2d/306504/306504.moc3"
+        ]
+      },
+      {
+        "level": "info",
+        "code": "SIZE-BLANK-TEX",
+        "detail": "5 个 4x4 / 30–42 B 空白 bloom 贴图（站点原始提供，旧批次同现象，非占位）",
+        "items": [
+          "characters/6/models/live2d/307905/textures/307905_6_bloom_00.webp",
+          "characters/isolde/models/live2d/308101/textures/308101_yisuoerde_bloom_01.webp",
+          "characters/kakania/models/live2d/308004/textures/308004_kkny_bloom_01.webp"
+        ]
+      },
+      {
+        "level": "info",
+        "code": "IMG-LOWRES",
+        "detail": "尤提姆立绘偏低分辨率（tooth_fairy 305301 66×44 / 305305 68×52），已目视确认为真实精灵图；matilda 304101 头像 140×140（其余 136×136），均为站点原始尺寸",
+        "items": [
+          "characters/tooth_fairy/images/udimo/305301_default.webp",
+          "characters/tooth_fairy/images/udimo/305305_the-woven-legend.webp",
+          "characters/matilda/images/avatar/304101_default.webp"
+        ]
+      },
+      {
+        "level": "low",
+        "code": "ORDER",
+        "detail": "新批 character.json.files 与 manifest 新块按路径字典序排列；旧 22 角色为「signature 优先 + 类别循环」的不规则顺序。属风格差异，不影响消费方，未改动",
+        "items": []
+      },
+      {
+        "level": "low",
+        "code": "README-STALE",
+        "detail": "README.md 仍为「二十二名角色」口径且未含第五批 20 角色；按任务要求未修改，发布前需由工程检修师更新",
+        "items": [
+          "README.md"
+        ]
+      }
+    ]
+  },
+  "issue_log": []
+}
