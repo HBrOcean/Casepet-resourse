@@ -1,0 +1,1692 @@
+{
+  "generated_at": "2026-12-22T22:55:00+08:00",
+  "source_site": "https://uttu.merui.net",
+  "snapshot_pages": [
+    "https://uttu.merui.net/profiles/",
+    "https://uttu.merui.net/garments/"
+  ],
+  "excluded_existing_dirs": [
+    "a_knight",
+    "apple",
+    "bkornblume",
+    "brimley",
+    "charon",
+    "cheng_heguang",
+    "click",
+    "druvis_iii",
+    "enigma",
+    "j",
+    "lucy",
+    "madam_z",
+    "mesmer_jr",
+    "nora",
+    "pavia",
+    "regulus",
+    "schneider",
+    "sonetto",
+    "sotheby",
+    "the_twins",
+    "windsong",
+    "x"
+  ],
+  "selection_rule": "站点 /profiles 存在 + 每个登记皮肤均有 Live2D(model3.json+moc3) 与 Q 版 skel；再按皮肤数降序、知名度与版本代表性人工收敛到 20 个",
+  "characters": [
+    {
+      "slug": "37",
+      "id": 3066,
+      "name_zh": "37",
+      "name_en": "37",
+      "rarity": 6,
+      "version": "1.4",
+      "source_page": "https://uttu.merui.net/profiles/37/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "306601",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "306602",
+          "slug": "a-prime-number",
+          "zh": "一位质数",
+          "en": "A Prime Number",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "306603",
+          "slug": "happy-bird-catcher",
+          "zh": "快乐的捕鸟人",
+          "en": "Happy Bird Catcher",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "306604",
+          "slug": "down-in-the-grotto",
+          "zh": "泉眼深处",
+          "en": "Down in the Grotto",
+          "category": "unique",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "306605",
+          "slug": "a-gift-of-nourishment",
+          "zh": "完美的流体",
+          "en": "A Gift of Nourishment",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "6",
+      "id": 3079,
+      "name_zh": "6",
+      "name_en": "6",
+      "rarity": 6,
+      "version": "1.4",
+      "source_page": "https://uttu.merui.net/profiles/6/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "307901",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "307902",
+          "slug": "the-perfect-number",
+          "zh": "完备者",
+          "en": "The Perfect Number",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "307903",
+          "slug": "time-and-location",
+          "zh": "何时何地",
+          "en": "Time and Location",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "307904",
+          "slug": "by-the-razed-polis",
+          "zh": "于火中得见",
+          "en": "By the Razed Polis",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "307905",
+          "slug": "a-hymn-to-seclusion",
+          "zh": "孤独赞美诗",
+          "en": "A Hymn to Seclusion",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tooth_fairy",
+      "id": 3053,
+      "name_zh": "牙仙",
+      "name_en": "Tooth Fairy",
+      "rarity": 6,
+      "version": "1.2",
+      "source_page": "https://uttu.merui.net/profiles/tooth_fairy/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "305301",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "305302",
+          "slug": "sweet-dream",
+          "zh": "“甜美的梦”",
+          "en": "\"Sweet Dream\"",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "305303",
+          "slug": "ace-through-the-bagel",
+          "zh": "贝果核",
+          "en": "Ace Through the Bagel",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "305304",
+          "slug": "fairies-dancing-at-dawn",
+          "zh": "妖精蹈足于晨",
+          "en": "Fairies Dancing at Dawn",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "305305",
+          "slug": "the-woven-legend",
+          "zh": "彩衣曲",
+          "en": "The Woven Legend",
+          "category": "unique",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "voyager",
+      "id": 3048,
+      "name_zh": "远旅",
+      "name_en": "Voyager",
+      "rarity": 6,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/voyager/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "304801",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "304802",
+          "slug": "a-wordless-letter",
+          "zh": "少言的信",
+          "en": "A Wordless Letter",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304803",
+          "slug": "new-journey",
+          "zh": "再一次上路",
+          "en": "New Journey",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304804",
+          "slug": "choir-of-the-stars",
+          "zh": "群星齐唱时",
+          "en": "Choir of the Stars",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304805",
+          "slug": "with-the-surge-of-the-cosmic-tide",
+          "zh": "当宇宙潮涌",
+          "en": "With the Surge of the Cosmic Tide",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kakania",
+      "id": 3080,
+      "name_zh": "卡卡尼亚",
+      "name_en": "Kakania",
+      "rarity": 6,
+      "version": "1.9",
+      "source_page": "https://uttu.merui.net/profiles/kakania/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "308001",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308002",
+          "slug": "reflections-within-reflections",
+          "zh": "映像之映像",
+          "en": "Reflections Within Reflections",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308003",
+          "slug": "seminars-on-serenity",
+          "zh": "心曲沙龙",
+          "en": "Seminars on Serenity",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308004",
+          "slug": "guardian-of-the-broken",
+          "zh": "时代病陪护",
+          "en": "Guardian of the Broken",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308005",
+          "slug": "the-gourmet-counselor",
+          "zh": "镜中上校",
+          "en": "The Gourmet Counselor",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kiperina",
+      "id": 3117,
+      "name_zh": "库珀花环",
+      "name_en": "Kiperina",
+      "rarity": 6,
+      "version": "2.7",
+      "source_page": "https://uttu.merui.net/profiles/kiperina/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 5,
+      "skins": [
+        {
+          "id": "311701",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "311702",
+          "slug": "a-box-of-marbles",
+          "zh": "弹珠匣",
+          "en": "A Box of Marbles",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "311703",
+          "slug": "the-universe-in-the-rooks-shell",
+          "zh": "宇宙之壳",
+          "en": "The Universe in the Rook's Shell",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "311704",
+          "slug": "a-utopia-in-painted-glass",
+          "zh": "玻璃乌托邦",
+          "en": "A Utopia in Painted Glass",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "311705",
+          "slug": "star-shepherdess",
+          "zh": "牧于晚星",
+          "en": "Star Shepherdess",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lilya",
+      "id": 3004,
+      "name_zh": "红弩箭",
+      "name_en": "Lilya",
+      "rarity": 6,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/lilya/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "300401",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": true,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "300402",
+          "slug": "barents-sea-witch",
+          "zh": "巴伦支海女巫",
+          "en": "Barents Sea Witch",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "300403",
+          "slug": "the-art-of-destreza",
+          "zh": "几何技艺",
+          "en": "The Art of Destreza",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "300404",
+          "slug": "justice-cannot-be-delayed",
+          "zh": "永不迟到的公正",
+          "en": "Justice Cannot Be Delayed",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "an-an_lee",
+      "id": 3039,
+      "name_zh": "泥鯭的士",
+      "name_en": "An-an Lee",
+      "rarity": 6,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/an-an_lee/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "303901",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "303902",
+          "slug": "ghost-predator-of-hk",
+          "zh": "HK鬼见愁",
+          "en": "Ghost Predator of HK",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "303903",
+          "slug": "between-clouds-and-pine-trees",
+          "zh": "松云之间",
+          "en": "Between Clouds and Pine Trees",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "303904",
+          "slug": "symbiotic-lee-ly",
+          "zh": "共生花",
+          "en": "Symbiotic Lee-ly",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "matilda",
+      "id": 3041,
+      "name_zh": "玛蒂尔达",
+      "name_en": "Matilda",
+      "rarity": 5,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/matilda/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "304101",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "304102",
+          "slug": "chef-de-madame",
+          "zh": "首席淑女",
+          "en": "Chef de Madame",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304103",
+          "slug": "the-geniuss-holiday",
+          "zh": "天才假日",
+          "en": "The Genius's Holiday",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304104",
+          "slug": "the-great-taste-investigator",
+          "zh": "尝鲜调查员",
+          "en": "The Great Taste Investigator",
+          "category": "free",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tennant",
+      "id": 3043,
+      "name_zh": "坦南特",
+      "name_en": "Tennant",
+      "rarity": 5,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/tennant/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "304301",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "304302",
+          "slug": "gent-cullinan",
+          "zh": "库里南绅士",
+          "en": "Gent Cullinan",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304303",
+          "slug": "roaming-in-delhi",
+          "zh": "德里漫步",
+          "en": "Roaming in Delhi",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304304",
+          "slug": "dueling-connoisseurs",
+          "zh": "鉴赏家之战",
+          "en": "Dueling Connoisseurs",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "medicine_pocket",
+      "id": 3047,
+      "name_zh": "兔毛手袋",
+      "name_en": "Medicine Pocket",
+      "rarity": 6,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/medicine_pocket/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "304701",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "304702",
+          "slug": "beware-of-dog",
+          "zh": "内有恶犬",
+          "en": "Beware of Dog",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "304703",
+          "slug": "the-cosmos-photographer",
+          "zh": "宇宙写真者",
+          "en": "The Cosmos Photographer",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 5
+          }
+        },
+        {
+          "id": "304704",
+          "slug": "forever-is-too-short",
+          "zh": "永生苦短",
+          "en": "Forever Is Too Short",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "eternity",
+      "id": 3051,
+      "name_zh": "温妮弗雷德",
+      "name_en": "Eternity",
+      "rarity": 6,
+      "version": "1.0",
+      "source_page": "https://uttu.merui.net/profiles/eternity/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "305101",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "305102",
+          "slug": "lady-of-the-evernight",
+          "zh": "永夜的淑女",
+          "en": "Lady of the Evernight",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "305103",
+          "slug": "a-visit-to-the-arctic",
+          "zh": "极地远望",
+          "en": "A Visit to the Arctic",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "305104",
+          "slug": "the-golden-nurturer",
+          "zh": "以黄金哺育",
+          "en": "The Golden Nurturer",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jessica",
+      "id": 3056,
+      "name_zh": "洁西卡",
+      "name_en": "Jessica",
+      "rarity": 6,
+      "version": "1.2",
+      "source_page": "https://uttu.merui.net/profiles/jessica/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "305601",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "305602",
+          "slug": "hide-and-seek",
+          "zh": "捉迷藏",
+          "en": "Hide and Seek",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "305603",
+          "slug": "voyage-from-your-bed",
+          "zh": "午后曳航",
+          "en": "Voyage from Your Bed",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "305604",
+          "slug": "the-sound-of-paradise",
+          "zh": "乐园之声",
+          "en": "The Sound of Paradise",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "melania",
+      "id": 3062,
+      "name_zh": "梅兰妮",
+      "name_en": "Melania",
+      "rarity": 6,
+      "version": "1.1",
+      "source_page": "https://uttu.merui.net/profiles/melania/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "306201",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "306202",
+          "slug": "the-ramirez-style",
+          "zh": "拉米雷斯风格",
+          "en": "The Ramirez Style",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "306203",
+          "slug": "a-peaceful-night",
+          "zh": "夜晚如此祥和",
+          "en": "A Peaceful Night",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "306204",
+          "slug": "red-and-white",
+          "zh": "红与白",
+          "en": "Red and White",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "marcus",
+      "id": 3065,
+      "name_zh": "马库斯",
+      "name_en": "Marcus",
+      "rarity": 6,
+      "version": "1.7",
+      "source_page": "https://uttu.merui.net/profiles/marcus/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "306501",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "306502",
+          "slug": "a-returning-wind",
+          "zh": "风儿吹回那日",
+          "en": "A Returning Wind",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "306503",
+          "slug": "on-the-white-sand",
+          "zh": "白沙与风",
+          "en": "On the White Sand",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "306504",
+          "slug": "to-the-gates-of-the-underworld",
+          "zh": "致冥府的门扉",
+          "en": "To the Gates of the Underworld",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "spathodea",
+      "id": 3073,
+      "name_zh": "可燃点",
+      "name_en": "Spathodea",
+      "rarity": 6,
+      "version": "1.5",
+      "source_page": "https://uttu.merui.net/profiles/spathodea/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "307301",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "307302",
+          "slug": "sparrow-hummingbird-flower",
+          "zh": "雀儿、火焰、花",
+          "en": "Sparrow, Hummingbird, Flower",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "307303",
+          "slug": "onwards-to-victory",
+          "zh": "胜利冲刺",
+          "en": "Onwards, To Victory!",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "307304",
+          "slug": "fire-lotus",
+          "zh": "火芙蕖",
+          "en": "Fire Lotus",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "isolde",
+      "id": 3081,
+      "name_zh": "伊索尔德",
+      "name_en": "Isolde",
+      "rarity": 6,
+      "version": "1.7",
+      "source_page": "https://uttu.merui.net/profiles/isolde/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "308101",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308102",
+          "slug": "polyphony",
+          "zh": "多重唱",
+          "en": "Polyphony",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308103",
+          "slug": "and-all-that-jazz",
+          "zh": "爵士春秋",
+          "en": "And All That Jazz",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308104",
+          "slug": "the-last-fluttering-beat",
+          "zh": "若向死振翅",
+          "en": "The Last Fluttering Beat",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "vila",
+      "id": 3087,
+      "name_zh": "维拉",
+      "name_en": "Vila",
+      "rarity": 6,
+      "version": "1.8",
+      "source_page": "https://uttu.merui.net/profiles/vila/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "308701",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308702",
+          "slug": "towards-the-ideal-life",
+          "zh": "向理想，向生活",
+          "en": "Towards the Ideal Life",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308703",
+          "slug": "by-the-painted-city",
+          "zh": "远眺色彩",
+          "en": "By the Painted City",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308704",
+          "slug": "daughter-of-the-wine-dark-sea",
+          "zh": "酒色之海的女儿",
+          "en": "Daughter of the Wine-Dark Sea",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    },
+    {
+      "slug": "semmelweis",
+      "id": 3088,
+      "name_zh": "塞梅尔维斯",
+      "name_en": "Semmelweis",
+      "rarity": 6,
+      "version": "1.9",
+      "source_page": "https://uttu.merui.net/profiles/semmelweis/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "308801",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "308802",
+          "slug": "the-mirror",
+          "zh": "镜",
+          "en": "The Mirror",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308803",
+          "slug": "a-knock-on-the-door",
+          "zh": "叩门礼仪",
+          "en": "A Knock on the Door",
+          "category": "basic",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "308804",
+          "slug": "the-wax-and-wane-of-the-heart",
+          "zh": "心之盈亏",
+          "en": "The Wax and Wane of the Heart",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mercuria",
+      "id": 3095,
+      "name_zh": "环状水星",
+      "name_en": "Mercuria",
+      "rarity": 6,
+      "version": "2.0",
+      "source_page": "https://uttu.merui.net/profiles/mercuria/",
+      "profile_http": 200,
+      "signature_http": 200,
+      "skin_count": 4,
+      "skins": [
+        {
+          "id": "309501",
+          "slug": "default",
+          "zh": "默认",
+          "en": "Default",
+          "category": "default",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": false,
+            "image_categories_present": 7
+          }
+        },
+        {
+          "id": "309502",
+          "slug": "the-universe-holds-its-breath",
+          "zh": "宇宙屏息时",
+          "en": "The Universe Holds Its Breath",
+          "category": "insight",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": false,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "309503",
+          "slug": "midnight-mistmancer",
+          "zh": "午夜曼波",
+          "en": "Midnight Mistmancer",
+          "category": "roar_jukebox",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": false,
+            "background": true,
+            "image_categories_present": 6
+          }
+        },
+        {
+          "id": "309504",
+          "slug": "the-nightmares-carol",
+          "zh": "惊魂夜颂歌",
+          "en": "The Nightmare's Carol",
+          "category": "advanced",
+          "assets": {
+            "live2d": true,
+            "moc3": true,
+            "chibi": true,
+            "spine": false,
+            "udimo_model": true,
+            "background": true,
+            "image_categories_present": 7
+          }
+        }
+      ]
+    }
+  ],
+  "probe_note": "可用性为 2026-12-22 对 model.merui.net / assets.merui.net 的 HEAD 探测结果；存在单次假 404（已复核 304301、304703），执行抓取时必须每 URL 重试 3 次并以重试结果为准。"
+}
