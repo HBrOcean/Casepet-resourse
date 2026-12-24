@@ -1,0 +1,216 @@
+{
+  "Version": 3,
+  "Name": "v2a5_311002_liangyue",
+  "FileReferences": {
+    "Moc": "311002.moc3",
+    "Textures": [
+      "textures/311002_liangyue_00.webp",
+      "textures/311002_liangyue_01.webp",
+      "textures/311002_liangyue_bloom_00.webp",
+      "textures/311002_liangyue_bloom_01.webp",
+      "textures/object_128_dzx.webp",
+      "textures/object_153_ld.webp",
+      "textures/object_154_ld.webp"
+    ],
+    "DisplayInfo": null,
+    "Physics": null,
+    "Motions": {
+      "b_dageda1_end": [
+        {
+          "File": "motions/b_dageda1_end.motion3.json"
+        }
+      ],
+      "b_dageda1_loop": [
+        {
+          "File": "motions/b_dageda1_loop.motion3.json"
+        }
+      ],
+      "b_dageda1_start": [
+        {
+          "File": "motions/b_dageda1_start.motion3.json"
+        }
+      ],
+      "b_diantou": [
+        {
+          "File": "motions/b_diantou.motion3.json"
+        }
+      ],
+      "b_fuxiong": [
+        {
+          "File": "motions/b_fuxiong.motion3.json"
+        }
+      ],
+      "b_idle": [
+        {
+          "File": "motions/b_idle.motion3.json"
+        }
+      ],
+      "b_jiaohu_end1": [
+        {
+          "File": "motions/b_jiaohu_end1.motion3.json"
+        }
+      ],
+      "b_jiaohu_end2": [
+        {
+          "File": "motions/b_jiaohu_end2.motion3.json"
+        }
+      ],
+      "b_jiaohu_loop": [
+        {
+          "File": "motions/b_jiaohu_loop.motion3.json"
+        }
+      ],
+      "b_jiaohu_start": [
+        {
+          "File": "motions/b_jiaohu_start.motion3.json"
+        }
+      ],
+      "b_jilu": [
+        {
+          "File": "motions/b_jilu.motion3.json"
+        }
+      ],
+      "b_mingxiang": [
+        {
+          "File": "motions/b_mingxiang.motion3.json"
+        }
+      ],
+      "b_ruchang": [
+        {
+          "File": "motions/b_ruchang.motion3.json"
+        }
+      ],
+      "b_sikao": [
+        {
+          "File": "motions/b_sikao.motion3.json"
+        }
+      ],
+      "b_tanshou": [
+        {
+          "File": "motions/b_tanshou.motion3.json"
+        }
+      ],
+      "b_yaotou": [
+        {
+          "File": "motions/b_yaotou.motion3.json"
+        }
+      ],
+      "t_bizui": [
+        {
+          "File": "motions/t_bizui.motion3.json"
+        }
+      ],
+      "t_idle": [
+        {
+          "File": "motions/t_idle.motion3.json"
+        }
+      ],
+      "t_jingya": [
+        {
+          "File": "motions/t_jingya.motion3.json"
+        }
+      ],
+      "t_jingya_bizui": [
+        {
+          "File": "motions/t_jingya_bizui.motion3.json"
+        }
+      ],
+      "t_nanguo": [
+        {
+          "File": "motions/t_nanguo.motion3.json"
+        }
+      ],
+      "t_nanguo_bizui": [
+        {
+          "File": "motions/t_nanguo_bizui.motion3.json"
+        }
+      ],
+      "t_shengqi": [
+        {
+          "File": "motions/t_shengqi.motion3.json"
+        }
+      ],
+      "t_shengqi_bizui": [
+        {
+          "File": "motions/t_shengqi_bizui.motion3.json"
+        }
+      ],
+      "t_tongku": [
+        {
+          "File": "motions/t_tongku.motion3.json"
+        }
+      ],
+      "t_tongku_bizui": [
+        {
+          "File": "motions/t_tongku_bizui.motion3.json"
+        }
+      ],
+      "t_weixiao": [
+        {
+          "File": "motions/t_weixiao.motion3.json"
+        }
+      ],
+      "t_weixiao_bizui": [
+        {
+          "File": "motions/t_weixiao_bizui.motion3.json"
+        }
+      ],
+      "t_yansu": [
+        {
+          "File": "motions/t_yansu.motion3.json"
+        }
+      ],
+      "t_yansu_bizui": [
+        {
+          "File": "motions/t_yansu_bizui.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "e_yansu",
+        "File": "expressions/e_yansu.exp3.json"
+      },
+      {
+        "Name": "e_shengqi",
+        "File": "expressions/e_shengqi.exp3.json"
+      },
+      {
+        "Name": "e_jingya",
+        "File": "expressions/e_jingya.exp3.json"
+      },
+      {
+        "Name": "e_idle",
+        "File": "expressions/e_idle.exp3.json"
+      },
+      {
+        "Name": "e_tongku",
+        "File": "expressions/e_tongku.exp3.json"
+      },
+      {
+        "Name": "e_weixiao",
+        "File": "expressions/e_weixiao.exp3.json"
+      },
+      {
+        "Name": "e_nanguo",
+        "File": "expressions/e_nanguo.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

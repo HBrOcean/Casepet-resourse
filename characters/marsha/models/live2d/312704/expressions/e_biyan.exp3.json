@@ -1,0 +1,37 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.3,
+  "FadeOutTime": 0.3,
+  "Parameters": [
+    {
+      "Id": "ParamEyeLOpen",
+      "Value": -1.0,
+      "Blend": 1
+    },
+    {
+      "Id": "Parambq13",
+      "Value": 0.0,
+      "Blend": 1
+    },
+    {
+      "Id": "Parambq12",
+      "Value": 0.0,
+      "Blend": 1
+    },
+    {
+      "Id": "Parambq34",
+      "Value": 0.0,
+      "Blend": 1
+    },
+    {
+      "Id": "Parambq78",
+      "Value": 0.0,
+      "Blend": 1
+    },
+    {
+      "Id": "ParamCheek",
+      "Value": 0.0,
+      "Blend": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Casepet-resourse
 
 [Casepet](https://github.com/Fletus-cry/Casepet) 的配套角色素材资源库，素材取自游戏资料站
-[uttu.merui.net](https://uttu.merui.net)，已收录四十二名角色、159 套皮肤：
+[uttu.merui.net](https://uttu.merui.net)，已收录六十二名角色、233 套皮肤：
 
 | 角色 | 英文名 | 角色 ID | 皮肤数 | 文件数 | 体积 |
 | --- | --- | --- | --- | --- | --- |
@@ -47,10 +47,30 @@
 | 维拉 | Vila | 3087 | 4 | 232 | 64.7 MiB |
 | 塞梅尔维斯 | Semmelweis | 3088 | 4 | 209 | 48.9 MiB |
 | 环状水星 | Mercuria | 3095 | 4 | 190 | 46.3 MiB |
-| **合计** | | | **159** | **7120** | **1650.3 MiB** |
+| 纸信圈儿 | Flutterpage | 3105 | 4 | 211 | 61.7 MiB |
+| 阿莱夫 | Aleph | 3113 | 4 | 169 | 49.3 MiB |
+| 玛丽安娜 | Sentinel | 3126 | 4 | 207 | 42.9 MiB |
+| 洛伦兹蝴蝶 | Lorentz Butterfly | 3139 | 4 | 221 | 49.4 MiB |
+| 珐琅眼 | Coppélia | 3144 | 4 | 240 | 65.7 MiB |
+| 蓝手帕 | Tuesday | 3098 | 4 | 196 | 44.6 MiB |
+| 笃笃骨 | Willow | 3104 | 4 | 205 | 47.2 MiB |
+| 图图石子 | Fatutu | 3109 | 4 | 244 | 61.8 MiB |
+| 虚构集 | Recoleta | 3114 | 4 | 221 | 58.0 MiB |
+| 冷周六 | Hissabeth | 3116 | 4 | 223 | 53.5 MiB |
+| 莫莉德尔 | Moldir | 3121 | 4 | 205 | 53.0 MiB |
+| 野树莓 | Rubuska | 3125 | 4 | 246 | 70.2 MiB |
+| 玛尔纱 | Marsha | 3127 | 4 | 215 | 58.9 MiB |
+| 伽菈波那 | Kaalaa Baunaa | 3070 | 4 | 151 | 27.3 MiB |
+| 曲娘 | Jiu Niangzi | 3083 | 3 | 172 | 53.1 MiB |
+| 天使娜娜 | Anjo Nala | 3100 | 3 | 214 | 53.5 MiB |
+| 芭卡洛儿 | Barcarola | 3108 | 3 | 153 | 35.4 MiB |
+| 梁月 | Liang Yue | 3110 | 3 | 181 | 44.7 MiB |
+| 诺谛卡 | Nautika | 3120 | 3 | 212 | 64.8 MiB |
+| 贝丽尔 | Beryl | 3134 | 3 | 219 | 62.8 MiB |
+| **合计** | | | **233** | **11225** | **2708.3 MiB** |
 
-> 合计 42 个角色 / 159 套皮肤 / 7,120 个素材文件 / 1,730,490,603 B（约 1.61 GiB），其中第五批为 20 个角色 / 86 套皮肤 / 4,616 个文件 / 1,106,795,918 B。
-> 「文件数」不含各角色目录下的 `character.json`（42 个，共 579,173 B），与 `manifest.json` 的 `totals.files` / `totals.bytes` 口径一致。
+> 合计 62 个角色 / 233 套皮肤 / 11,225 个素材文件 / 2,839,843,371 B（约 2708.3 MiB），其中第六批为 20 个角色 / 74 套皮肤 / 4,105 个文件 / 1,109,352,768 B。
+> 「文件数」不含各角色目录下的 `character.json`（62 个，共 915,209 B），与 `manifest.json` 的 `totals.files` / `totals.bytes` 口径一致。
 
 > 「喀嚓喀嚓」（Click / 3049）为站点中文名；任务书写作「咔嚓咔嚓」系同字异写，本库以站点为准。
 
@@ -169,11 +189,34 @@ casepet-resourse/
     ├── isolde/                    # 伊索尔德 Isolde
     ├── vila/                      # 维拉 Vila
     ├── semmelweis/                # 塞梅尔维斯 Semmelweis
-    └── mercuria/                  # 环状水星 Mercuria
+    ├── mercuria/                  # 环状水星 Mercuria
+    ├── flutterpage/               # 纸信圈儿 Flutterpage
+    ├── aleph/                     # 阿莱夫 Aleph
+    ├── sentinel/                  # 玛丽安娜 Sentinel
+    ├── lorentz_butterfly/         # 洛伦兹蝴蝶 Lorentz Butterfly
+    ├── coppélia/                  # 珐琅眼 Coppélia（非 ASCII slug，站点原值）
+    ├── tuesday/                   # 蓝手帕 Tuesday
+    ├── willow/                    # 笃笃骨 Willow
+    ├── fatutu/                    # 图图石子 Fatutu
+    ├── recoleta/                  # 虚构集 Recoleta
+    ├── hissabeth/                 # 冷周六 Hissabeth
+    ├── moldir/                    # 莫莉德尔 Moldir
+    ├── rubuska/                   # 野树莓 Rubuska
+    ├── marsha/                    # 玛尔纱 Marsha
+    ├── kaalaa_baunaa/             # 伽菈波那 Kaalaa Baunaa（307004 无 Live2D）
+    ├── jiu_niangzi/               # 曲娘 Jiu Niangzi
+    ├── anjo_nala/                 # 天使娜娜 Anjo Nala
+    ├── barcarola/                 # 芭卡洛儿 Barcarola
+    ├── liang_yue/                 # 梁月 Liang Yue
+    ├── nautika/                   # 诺谛卡 Nautika
+    └── beryl/                     # 贝丽尔 Beryl
 ```
 
 模型目录内保持站点原始文件名（`{id}.model3.json`、`{id}.moc3`、`textures/…`），目录名即资源 ID，
 可直接被 casepet 识别，详见「四、与 casepet 对接」。
+
+第六批 20 个角色均无 `models/spine`（站点未提供全身 Spine）；`coppélia` 为站点原值非 ASCII slug，
+目录名与 `source_page` 的 URL 编码见「四、命名规则」。
 
 ---
 
@@ -548,6 +591,180 @@ casepet-resourse/
 | 309503 | 午夜曼波 | Midnight Mistmancer | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
 | 309504 | 惊魂夜颂歌 | The Nightmare's Carol | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
 
+### 纸信圈儿 Flutterpage（3105）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310501 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310502 | 啁啾来访日 | Chirpy Morning Ringer | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310503 | 明日的春风 | Gently Comes the Thawing Breeze | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310504 | 原子时报晓 | Atomic Alarm | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 阿莱夫 Aleph（3113）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 311301 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311302 | 无限议题 | Infinitude | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 311303 | 意象的欢宴 | A Feast of Imagery | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311304 | 迷走殿堂 | In His Palace | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 玛丽安娜 Sentinel（3126）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 312601 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312602 | 孽的锁链 | The Shackles of Sin | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 312603 | 镜廊宣言 | By Reflections Witnessed | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312606 | 称量罪与理 | Weighing Sin and Justice | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 洛伦兹蝴蝶 Lorentz Butterfly（3139）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 313901 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 313902 | 雨、混沌、翅震颤 | Rain, Chaos, and Fluttering | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 313903 | 致命银弦 | Finale in Silver | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 313904 | 我之野兽 | The Beast Within Me | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 珐琅眼 Coppélia（3144）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 314401 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 314402 | 自鸣乐器之歌 | Song of the Self-Playing Instrument | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 314403 | 醒时声 | Sounds that Wake Her | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 314404 | 窗外新世界 | A World Through the Porthole | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 蓝手帕 Tuesday（3098）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 309801 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 309802 | 恐惧女主人 | Miss Horror | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 309803 | 玉瓶宝鉴 | Story of the Jade Vase | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 309804 | 冷襁褓 | Cold Cradle | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 笃笃骨 Willow（3104）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310401 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310402 | 旷然独舞 | Lone Dancer | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310403 | 第二枚预兆 | The Last Portent | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310404 | 裁春衫 | Reborn and Restored | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 图图石子 Fatutu（3109）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310901 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310902 | 消逝的涟漪 | Fading Ripples | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310903 | 曲线的居所 | Casa of the Curved Lines | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+| 310905 | 故梦罅隙间 | Fragments of An Old Dream | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 虚构集 Recoleta（3114）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 311401 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311402 | 卷首语 | Foreword | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 311403 | 拉曼却幻想 | The Knight of La Mancha | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311404 | 文字，自始至终 | The Weight of Words | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 冷周六 Hissabeth（3116）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 311601 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311602 | 电子丛林发展史 | Digital Jungle | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 311603 | 群蛇的春祭 | Serpentine Primavera | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311604 | 巫阳抚彗歌 | Verses to Heaven | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 莫莉德尔 Moldir（3121）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 312101 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312102 | 永不遗忘的 | Things Never Forgotten | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 312103 | 石头城挽歌 | Idyll of the Luberon | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312104 | 玫瑰午睡时 | Repose Amidst the Roses | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 野树莓 Rubuska（3125）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 312501 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312502 | 魔笛手之梦 | The Piper's Dream | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 312503 | 踏影歌 | Song of the Shadow Dancer | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312505 | 直到传奇成真 | The Legend-to-Be | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 玛尔纱 Marsha（3127）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 312701 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312702 | 我曾如此宣誓—— | And This I Swear | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 312703 | 不熄的怀抱 | The Ever-Burning Embrace | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312704 | 告慰尘与惘 | Solace for the Lost | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+### 伽菈波那 Kaalaa Baunaa（3070）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 307001 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 307002 | 仰望者 | The Star Reader | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 307003 | 勾手，起跳，悬停 | Swing, Rise, Suspend | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 307004 | 太阳何时瞑目 | Till the Sun Falls | basic | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Q 版模型 |
+
+### 曲娘 Jiu Niangzi（3083）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 308301 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 308302 | 天光照衣 | Let There Be a Way Out | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 308303 | 壁上桃源 | Blossom Spring Fairy | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 天使娜娜 Anjo Nala（3100）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310001 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310002 | 无忧年代 | Carefree Days | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310003 | 恶之果 | Forbidden Fruit | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 芭卡洛儿 Barcarola（3108）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310801 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310802 | 海风领奏 | As the Sea Breeze Leads | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310803 | 飞越行星带 | Asteroid Allegro | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 梁月 Liang Yue（3110）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 311001 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 311002 | 青瓦之上 | Above the Green Tiles | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 311003 | 照雪明 | The Moon's Reflection | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 诺谛卡 Nautika（3120）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 312001 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 312002 | “未知”的背面 | Behind the "Unknown" | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 312003 | 名以光辉 | From Darkness, Light | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 贝丽尔 Beryl（3134）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 313401 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 313402 | 水上浮光 | The Flowing Stream's Luster | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 313403 | 释命运以弦音 | Plucking the Strings of Fate | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
 ### 模型汇总
 
 | 角色 | Live2D | Q 版 Spine | 全身 Spine | 尤提姆 Spine |
@@ -594,6 +811,26 @@ casepet-resourse/
 | 维拉 | 4（308701/308702/308703/308704） | 4 | 0 | 3（308701/308703/308704） |
 | 塞梅尔维斯 | 4（308801/308802/308803/308804） | 4 | 0 | 1（308801） |
 | 环状水星 | 4（309501/309502/309503/309504） | 4 | 0 | 2（309501/309504） |
+| 纸信圈儿 | 4（310501/310502/310503/310504） | 4 | 0 | 3（310501/310503/310504） |
+| 阿莱夫 | 4（311301/311302/311303/311304） | 4 | 0 | 3（311301/311303/311304） |
+| 玛丽安娜 | 4（312601/312602/312603/312606） | 4 | 0 | 3（312601/312603/312606） |
+| 洛伦兹蝴蝶 | 4（313901/313902/313903/313904） | 4 | 0 | 3（313901/313903/313904） |
+| 珐琅眼 | 4（314401/314402/314403/314404） | 4 | 0 | 3（314401/314403/314404） |
+| 蓝手帕 | 4（309801/309802/309803/309804） | 4 | 0 | 2（309801/309803） |
+| 笃笃骨 | 4（310401/310402/310403/310404） | 4 | 0 | 2（310401/310403） |
+| 图图石子 | 4（310901/310902/310903/310905） | 4 | 0 | 2（310901/310905） |
+| 虚构集 | 4（311401/311402/311403/311404） | 4 | 0 | 2（311401/311403） |
+| 冷周六 | 4（311601/311602/311603/311604） | 4 | 0 | 2（311601/311603） |
+| 莫莉德尔 | 4（312101/312102/312103/312104） | 4 | 0 | 2（312101/312103） |
+| 野树莓 | 4（312501/312502/312503/312505） | 4 | 0 | 2（312501/312503） |
+| 玛尔纱 | 4（312701/312702/312703/312704） | 4 | 0 | 2（312701/312703） |
+| 伽菈波那 | 3（307001/307002/307003） | 4 | 0 | 2（307001/307003） |
+| 曲娘 | 3（308301/308302/308303） | 3 | 0 | 2（308301/308303） |
+| 天使娜娜 | 3（310001/310002/310003） | 3 | 0 | 2（310001/310003） |
+| 芭卡洛儿 | 3（310801/310802/310803） | 3 | 0 | 2（310801/310803） |
+| 梁月 | 3（311001/311002/311003） | 3 | 0 | 2（311001/311003） |
+| 诺谛卡 | 3（312001/312002/312003） | 3 | 0 | 2（312001/312003） |
+| 贝丽尔 | 3（313401/313402/313403） | 3 | 0 | 2（313401/313403） |
 
 ---
 
@@ -606,7 +843,8 @@ casepet-resourse/
    因为 `model3.json` 内部以相对路径引用同名文件，改名会破坏模型。
 5. 所有图片统一为 `.webp`（站点原生格式，保留透明通道）。
 6. 纯数字角色 slug（第五批 `37`、`6`）直接沿用站点 `/profiles/{slug}/` 原值，目录即 `characters/37/`、`characters/6/`，不额外加前缀，避免被误判为资源 ID。
-7. 皮肤英文名含撇号 / 引号时先删除符号再转 kebab-case，例如 `The Genius's Holiday` → `the-geniuss-holiday`、`The Queen's Game` → `the-queens-game`。
+7. 皮肤英文名含撇号 / 引号时先删除符号再转 kebab-case，例如 `The Genius's Holiday` → `the-geniuss-holiday`、`The Queen's Game` → `the-queens-game`；第六批沿用该规则，如 `The Piper's Dream` → `the-pipers-dream`、`Behind the "Unknown"` → `behind-the-unknown`、`The Flowing Stream's Luster` → `the-flowing-streams-luster`。
+8. 非 ASCII 角色 slug 沿用站点 `/profiles/{slug}/` 原值作为目录名与签名文件名，不做 ASCII 转写（第六批 `coppélia`，即 `characters/coppélia/signature/3144_coppélia.webp`）；`source_page` 按 URL 编码记为 `https://uttu.merui.net/profiles/copp%C3%A9lia/`，其余图片与模型文件名仍为 ASCII 皮肤 ID / slug。
 
 ---
 
@@ -637,11 +875,17 @@ Z女士为 NPC，模型 ID `501201`，同时提供 Live2D 与 Spine 两套；Liv
 全身 Spine 本批仅红弩箭默认皮肤 `300401` 一个，需复制本库的 `models/spine/300401`；
 Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导入。
 
+第六批 20 个角色的 74 套皮肤中，**73 套**提供 Live2D，可在线导入
+`https://model.merui.net/l2d/{皮肤ID}/{皮肤ID}.model3.json`；`307004`（Kaalaa Baunaa「太阳何时瞑目」）无 L2D，
+仅作 Q 版 / 立绘收录。本批无全身 Spine，74 套 Q 版 Spine 与 45 套尤提姆 Spine 需复制本库的
+`models/chibi/{id}` 与 `models/udimo/{id}` 目录。
+
 ---
 
 ## 六、已做的处理
 
-- **下载**：按角色页与皮肤页收集 ID，再按 CDN 规则逐文件下载；累计 7120 个文件（第一批 411 + 第二批 564 + 第三批 537 + 第四批 992 + 第五批 4616），全部为站点原始字节。
+- **第六批规模**：20 个角色 / 74 套皮肤 / 4,105 个素材文件 / 1,109,352,768 B（约 1058 MiB）；73 套 Live2D、74 套 Q 版 Spine、45 套尤提姆 Spine、34 张展示背景、0 套全身 Spine。全部保持站点原始字节，未裁剪、未转码。
+- **下载**：按角色页与皮肤页收集 ID，再按 CDN 规则逐文件下载；累计 11,225 个文件（第一批 411 + 第二批 564 + 第三批 537 + 第四批 992 + 第五批 4,616 + 第六批 4,105），全部为站点原始字节。
 - **去重**：按 sha256 对同角色、同类别图片查重，未发现重复图片（0 个）；跨角色存在站点共用的 glow / mask 贴图与空白 bloom 贴图（第五批 26 组，旧批次同现象），属源站通用资源，非串图。
 - **裁剪**：仅第一批对 7 张透明背景图片裁掉全透明边缘（立绘 4 张、半身像 3 张），
   原尺寸记录在 `manifest.json` 的 `note` 字段；裁剪后使用无损 WebP 重新编码，不影响画面内容。
@@ -649,6 +893,7 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
   第三批（程和光 / 卡戎 / 狼群 / 喀嚓喀嚓 / 未锈铠 / 宽檐帽，537 个文件）同样保持站点原始字节，未裁剪、未转码。
   第四批（8 角色，992 个文件）保持站点原始字节，未裁剪、未转码。
   第五批（20 角色 / 86 皮肤，4616 个文件）保持站点原始字节，未裁剪、未转码，便于 sha256 溯源。
+  第六批（20 角色 / 74 皮肤，4,105 个文件）保持站点原始字节，未裁剪、未转码，便于 sha256 溯源。
 - **格式统一**：所有图片统一为 WebP，透明通道保留；模型文件保持原生格式（moc3 / skel / atlas / json / webp）。
 - **命名统一**：见「四、命名规则」；模型目录统一为 `models/live2d`、`models/chibi`、`models/spine`、`models/udimo`。
 - **完整性校验**：脚本核对每个 `model3.json` 引用的 moc3 / 贴图 / 动作 / 表情文件均存在，
@@ -658,6 +903,9 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
   第五批另核 86 个 Live2D 模型（3449 条引用 + 86 个 `Moc`，共 3535 条）全部命中、340 张贴图全部可解码；
   125 个 Spine 目录（Q 版 86 + 尤提姆 38 + 全身 1）的 `.skel` 与 `.atlas` 齐全、贴图页 125/125 存在且尺寸与 `atlas` 声明一致；
   600 张图片全部解码通过，0 空文件、0 HTML 错误页落盘，`model3.json` Version 均为 3，`moc3` 均为 Cubism 版本 3。
+  第六批另核 73 个 Live2D 模型（3,205 个模型文件，441 张贴图、2,083 组动作、535 个表情）全部引用命中；
+  119 个 Spine 目录（Q 版 74 + 尤提姆 45）的 `.skel` / `.atlas` / 贴图齐全；
+  1,103 张图片全部解码通过，0 空文件、0 HTML 错误页落盘，`model3.json` Version 均为 3，`moc3` 均为 Cubism 版本 3。
 - **清单排序**：第五批 `manifest.json` / `character.json` 的 `files` 按路径字典序排列，旧 22 角色沿用了「签名优先 + 类别循环」的不规则顺序。
   两者仅为风格差异，不影响消费方，本次保持现状不重排。
 - **体量与异常说明**：第五批有 4 个 `bloom` 贴图为站点原始提供的 4×4 空白图（30–86 B），旧批次同样存在，非占位或损坏；
@@ -702,6 +950,11 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
 | 第五批全身 Spine | 85 个目录 / 170 个文件 404 | 86 套皮肤中仅红弩箭默认皮肤 `300401` 提供 `/spine/` 的 `.skel` + `.atlas`，其余 85 套两份文件均 404 |
 | 第五批尤提姆 Spine | 48 个目录 / 96 个文件 404 | 仅 38 套皮肤提供 `/udimo/` 的 `.skel` + `.atlas`，其余 48 套两份文件均 404 |
 | 第五批角色替换 | 无 | 20 个角色均为方案第 3 节原始入选者，未启用顺延池；86 套皮肤全部同时具备 Live2D 与 Q 版 Spine，未降级标准、未使用占位素材 |
+| 第六批 Live2D | 1 项 3×404 | `307004`（Kaalaa Baunaa「太阳何时瞑目」，basic）的 `model3.json` / `moc3` / 贴图均 3×404；该套仍有 Q 版与立绘 |
+| 第六批全身 Spine | 74 项 3×404 | 本批 74 套皮肤均未提供 `/spine/` 的 `.skel` + `.atlas`（对照 `300401` 端点正常，排除 URL 误判） |
+| 第六批尤提姆 Spine | 29 项目录 / 58 个文件 3×404 | 45/74 有；20 个 insight 皮肤全部缺失，另 9 个 4 皮肤角色的第 4 套（roar_jukebox / basic / advanced）亦缺 |
+| 第六批尤提姆立绘 | 29 项 3×404 | 与尤提姆 Spine 缺失集合一致，仅 45 套皮肤提供 `images/udimo/{id}.webp` |
+| 第六批 `live2dbg` 展示背景 | 40 项 3×404 | 34/74 有；20 个默认皮肤全部没有，insight 皮肤亦全部没有 |
 
 > 未使用任何替代图、占位图或生成素材，缺失项均如实标注。
 
