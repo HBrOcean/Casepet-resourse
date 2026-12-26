@@ -1,7 +1,7 @@
 # Casepet-resourse
 
 [Casepet](https://github.com/Fletus-cry/Casepet) 的配套角色素材资源库，素材取自游戏资料站
-[uttu.merui.net](https://uttu.merui.net)，已收录六十二名角色、233 套皮肤：
+[uttu.merui.net](https://uttu.merui.net)，已收录七十二名角色、263 套皮肤：
 
 | 角色 | 英文名 | 角色 ID | 皮肤数 | 文件数 | 体积 |
 | --- | --- | --- | --- | --- | --- |
@@ -67,10 +67,21 @@
 | 梁月 | Liang Yue | 3110 | 3 | 181 | 44.7 MiB |
 | 诺谛卡 | Nautika | 3120 | 3 | 212 | 64.8 MiB |
 | 贝丽尔 | Beryl | 3134 | 3 | 219 | 62.8 MiB |
-| **合计** | | | **233** | **11225** | **2708.3 MiB** |
+| 伊戈尔 | Igor | 3092 | 3 | 145 | 34.9 MiB |
+| 乌尔里希 | Ulrich | 3107 | 3 | 128 | 29.9 MiB |
+| 告死鸟 | Corvus | 3132 | 3 | 184 | 34.8 MiB |
+| 灰调蓝 | Brume | 3135 | 3 | 168 | 42.5 MiB |
+| 奠基石 | Cornerstone | 3140 | 3 | 163 | 31.5 MiB |
+| 回声谣 | Everecho | 3145 | 3 | 162 | 42.0 MiB |
+| 无名者 | Ms. Stranger | 3147 | 3 | 158 | 43.1 MiB |
+| 赫多涅 | Hedone | 3156 | 3 | 190 | 47.0 MiB |
+| 纳西索斯 | Narcissus | 3157 | 3 | 166 | 45.2 MiB |
+| 帕米埃 | Dikke | 3022 | 3 | 127 | 17.0 MiB |
+| **合计** | | | **263** | **12816** | **3076.2 MiB** |
 
-> 合计 62 个角色 / 233 套皮肤 / 11,225 个素材文件 / 2,839,843,371 B（约 2708.3 MiB），其中第六批为 20 个角色 / 74 套皮肤 / 4,105 个文件 / 1,109,352,768 B。
-> 「文件数」不含各角色目录下的 `character.json`（62 个，共 915,209 B），与 `manifest.json` 的 `totals.files` / `totals.bytes` 口径一致。
+> 合计 72 个角色 / 263 套皮肤 / 12,816 个素材文件 / 3,225,689,687 B（约 3076.2 MiB），
+> 其中第七批为 10 个角色 / 30 套皮肤 / 1,591 个文件 / 385,846,316 B。
+> 「文件数」不含各角色目录下的 `character.json`（72 个，共 1,044,490 B），与 `manifest.json` 的 `totals.files` / `totals.bytes` 口径一致。
 
 > 「喀嚓喀嚓」（Click / 3049）为站点中文名；任务书写作「咔嚓咔嚓」系同字异写，本库以站点为准。
 
@@ -209,7 +220,17 @@ casepet-resourse/
     ├── barcarola/                 # 芭卡洛儿 Barcarola
     ├── liang_yue/                 # 梁月 Liang Yue
     ├── nautika/                   # 诺谛卡 Nautika
-    └── beryl/                     # 贝丽尔 Beryl
+    ├── beryl/                     # 贝丽尔 Beryl
+    ├── igor/                      # 伊戈尔 Igor
+    ├── ulrich/                    # 乌尔里希 Ulrich
+    ├── corvus/                    # 告死鸟 Corvus
+    ├── brume/                     # 灰调蓝 Brume
+    ├── cornerstone/               # 奠基石 Cornerstone
+    ├── everecho/                  # 回声谣 Everecho
+    ├── ms._stranger/              # 无名者 Ms. Stranger（点号 slug，站点原值）
+    ├── hedone/                    # 赫多涅 Hedone
+    ├── narcissus/                 # 纳西索斯 Narcissus
+    └── dikke/                     # 帕米埃 Dikke
 ```
 
 模型目录内保持站点原始文件名（`{id}.model3.json`、`{id}.moc3`、`textures/…`），目录名即资源 ID，
@@ -217,6 +238,9 @@ casepet-resourse/
 
 第六批 20 个角色均无 `models/spine`（站点未提供全身 Spine）；`coppélia` 为站点原值非 ASCII slug，
 目录名与 `source_page` 的 URL 编码见「四、命名规则」。
+
+第七批 10 个角色同样均无 `models/spine`；`ms._stranger` 为站点原值点号 slug，
+目录名、签名文件名与 `source_page` 均按原值记录，见「四、命名规则」第 9 条。
 
 ---
 
@@ -765,6 +789,90 @@ casepet-resourse/
 | 313402 | 水上浮光 | The Flowing Stream's Luster | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
 | 313403 | 释命运以弦音 | Plucking the Strings of Fate | unique | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
 
+### 伊戈尔 Igor（3092）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 309201 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 309202 | 旗帜所指向的 | Where the Banner Points | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 309203 | 幽冥无归 | Returning Nevermore | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 乌尔里希 Ulrich（3107）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 310701 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 310702 | 缸中宇宙 | Universe in the Tank | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 310703 | 叩响天宇一角 | A Glimpse of the Cosmos | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 告死鸟 Corvus（3132）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 313201 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 313202 | 编织一寸温暖 | The Warmth She Knitted | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 313203 | 将哀啼也燃尽 | Burning Away Tears | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 灰调蓝 Brume（3135）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 313501 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 313502 | 意外停靠 | A Wayward Intermission | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 313503 | 海盐急速 | Full Quack Ahead | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 奠基石 Cornerstone（3140）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 314001 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 314002 | 基桩嵌于构想 | Grounded in Imagination | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 314003 | 生命之屋 | The Cabinet of Vivification | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 回声谣 Everecho（3145）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 314501 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 314502 | 静谧与光明 | Silence and Light | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 314503 | 为魂灵歌 | A Lullaby for the Spirits | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 无名者 Ms. Stranger（3147）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 314701 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 314702 | 无尽且唯一的路 | Down a Dark Path | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 314704 | 沉影探戈 | Waltz of the Depths | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+> `314703` 站点 `/garments/` 未登记，CDN 三类端点均 404；不收录、不推断。
+
+### 赫多涅 Hedone（3156）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 315601 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 315602 | 与过往碰杯 | A Cheers to the Past | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 315603 | 以暮光传授 | Beneath the Burning Glow | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 纳西索斯 Narcissus（3157）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 315701 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 315702 | 涟漪的裙裾 | Ripples Yet to Bloom | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 315703 | 穿行于圣吉尔斯 | Through St. Giles' Fair | advanced | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 背景 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+
+### 帕米埃 Dikke（3022）
+
+| 皮肤 ID | 中文名 | 英文名 | 类别 | 可获取素材 |
+| --- | --- | --- | --- | --- |
+| 302201 | 默认 | Default | default | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 尤提姆图 / 签名 / Live2D 模型 / Q 版模型 / 尤提姆模型 |
+| 302202 | 汉谟拉比之剑 | Sword of Hamurabi | insight | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / Live2D 模型 / Q 版模型 |
+| 302203 | 枪尖向上 | The Pointy End Up | roar_jukebox | 立绘 / L2D 立绘 / 半身像 / 头像 / 皮肤卡 / Q 版图 / 背景 / Live2D 模型 / Q 版模型 |
+
+> `302203` 的类别是站点实际值 `roar_jukebox`（不是 `advanced`），无尤提姆 Spine / 尤提姆图，但有展示背景。
+
 ### 模型汇总
 
 | 角色 | Live2D | Q 版 Spine | 全身 Spine | 尤提姆 Spine |
@@ -831,6 +939,16 @@ casepet-resourse/
 | 梁月 | 3（311001/311002/311003） | 3 | 0 | 2（311001/311003） |
 | 诺谛卡 | 3（312001/312002/312003） | 3 | 0 | 2（312001/312003） |
 | 贝丽尔 | 3（313401/313402/313403） | 3 | 0 | 2（313401/313403） |
+| 伊戈尔 | 3（309201/309202/309203） | 3 | 0 | 2（309201/309203） |
+| 乌尔里希 | 3（310701/310702/310703） | 3 | 0 | 2（310701/310703） |
+| 告死鸟 | 3（313201/313202/313203） | 3 | 0 | 2（313201/313203） |
+| 灰调蓝 | 3（313501/313502/313503） | 3 | 0 | 2（313501/313503） |
+| 奠基石 | 3（314001/314002/314003） | 3 | 0 | 2（314001/314003） |
+| 回声谣 | 3（314501/314502/314503） | 3 | 0 | 2（314501/314503） |
+| 无名者 | 3（314701/314702/314704） | 3 | 0 | 2（314701/314704） |
+| 赫多涅 | 3（315601/315602/315603） | 3 | 0 | 2（315601/315603） |
+| 纳西索斯 | 3（315701/315702/315703） | 3 | 0 | 2（315701/315703） |
+| 帕米埃 | 3（302201/302202/302203） | 3 | 0 | 1（302201） |
 
 ---
 
@@ -845,6 +963,7 @@ casepet-resourse/
 6. 纯数字角色 slug（第五批 `37`、`6`）直接沿用站点 `/profiles/{slug}/` 原值，目录即 `characters/37/`、`characters/6/`，不额外加前缀，避免被误判为资源 ID。
 7. 皮肤英文名含撇号 / 引号时先删除符号再转 kebab-case，例如 `The Genius's Holiday` → `the-geniuss-holiday`、`The Queen's Game` → `the-queens-game`；第六批沿用该规则，如 `The Piper's Dream` → `the-pipers-dream`、`Behind the "Unknown"` → `behind-the-unknown`、`The Flowing Stream's Luster` → `the-flowing-streams-luster`。
 8. 非 ASCII 角色 slug 沿用站点 `/profiles/{slug}/` 原值作为目录名与签名文件名，不做 ASCII 转写（第六批 `coppélia`，即 `characters/coppélia/signature/3144_coppélia.webp`）；`source_page` 按 URL 编码记为 `https://uttu.merui.net/profiles/copp%C3%A9lia/`，其余图片与模型文件名仍为 ASCII 皮肤 ID / slug。
+9. 点号角色 slug 沿用站点原值（第七批 `ms._stranger`）：目录为 `characters/ms._stranger/`，签名为 `characters/ms._stranger/signature/3147_ms._stranger.webp`，`source_page` 记为 `https://uttu.merui.net/profiles/ms._stranger/`，不做 ASCII 转写。
 
 ---
 
@@ -880,12 +999,17 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
 仅作 Q 版 / 立绘收录。本批无全身 Spine，74 套 Q 版 Spine 与 45 套尤提姆 Spine 需复制本库的
 `models/chibi/{id}` 与 `models/udimo/{id}` 目录。
 
+第七批 10 个角色的 30 套皮肤**全部**提供 Live2D，均可按模型 ID 在线导入
+`https://model.merui.net/l2d/{皮肤ID}/{皮肤ID}.model3.json`（例如 `309201`、`313401`、`315603`）。
+30 套 Q 版 Spine 与 19 套尤提姆 Spine 需复制本库的 `models/chibi/{id}` 与 `models/udimo/{id}` 目录；本批无全身 Spine。
+
 ---
 
 ## 六、已做的处理
 
+- **第七批规模**：10 个角色 / 30 套皮肤 / 1,591 个素材文件 / 385,846,316 B（约 368.0 MiB）；30 套 Live2D、30 套 Q 版 Spine、19 套尤提姆 Spine、10 张展示背景、0 套全身 Spine。全部保持站点原始字节，未裁剪、未转码。
 - **第六批规模**：20 个角色 / 74 套皮肤 / 4,105 个素材文件 / 1,109,352,768 B（约 1058 MiB）；73 套 Live2D、74 套 Q 版 Spine、45 套尤提姆 Spine、34 张展示背景、0 套全身 Spine。全部保持站点原始字节，未裁剪、未转码。
-- **下载**：按角色页与皮肤页收集 ID，再按 CDN 规则逐文件下载；累计 11,225 个文件（第一批 411 + 第二批 564 + 第三批 537 + 第四批 992 + 第五批 4,616 + 第六批 4,105），全部为站点原始字节。
+- **下载**：按角色页与皮肤页收集 ID，再按 CDN 规则逐文件下载；累计 12,816 个文件（第一批 411 + 第二批 564 + 第三批 537 + 第四批 992 + 第五批 4,616 + 第六批 4,105 + 第七批 1,591），全部为站点原始字节。
 - **去重**：按 sha256 对同角色、同类别图片查重，未发现重复图片（0 个）；跨角色存在站点共用的 glow / mask 贴图与空白 bloom 贴图（第五批 26 组，旧批次同现象），属源站通用资源，非串图。
 - **裁剪**：仅第一批对 7 张透明背景图片裁掉全透明边缘（立绘 4 张、半身像 3 张），
   原尺寸记录在 `manifest.json` 的 `note` 字段；裁剪后使用无损 WebP 重新编码，不影响画面内容。
@@ -906,6 +1030,9 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
   第六批另核 73 个 Live2D 模型（3,205 个模型文件，441 张贴图、2,083 组动作、535 个表情）全部引用命中；
   119 个 Spine 目录（Q 版 74 + 尤提姆 45）的 `.skel` / `.atlas` / 贴图齐全；
   1,103 张图片全部解码通过，0 空文件、0 HTML 错误页落盘，`model3.json` Version 均为 3，`moc3` 均为 Cubism 版本 3。
+  第七批另核 30 个 Live2D 模型（1,225 个模型文件，101 张贴图、855 组动作、209 个表情）全部引用命中；
+  49 个 Spine 目录（Q 版 30 + 尤提姆 19）的 `.skel` / `.atlas` / 贴图齐全；
+  369 张图片全部解码通过，0 空文件、0 HTML 错误页落盘，`model3.json` Version 均为 3，`moc3` 均为 Cubism 版本 3。
 - **清单排序**：第五批 `manifest.json` / `character.json` 的 `files` 按路径字典序排列，旧 22 角色沿用了「签名优先 + 类别循环」的不规则顺序。
   两者仅为风格差异，不影响消费方，本次保持现状不重排。
 - **体量与异常说明**：第五批有 4 个 `bloom` 贴图为站点原始提供的 4×4 空白图（30–86 B），旧批次同样存在，非占位或损坏；
@@ -955,6 +1082,12 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
 | 第六批尤提姆 Spine | 29 项目录 / 58 个文件 3×404 | 45/74 有；20 个 insight 皮肤全部缺失，另 9 个 4 皮肤角色的第 4 套（roar_jukebox / basic / advanced）亦缺 |
 | 第六批尤提姆立绘 | 29 项 3×404 | 与尤提姆 Spine 缺失集合一致，仅 45 套皮肤提供 `images/udimo/{id}.webp` |
 | 第六批 `live2dbg` 展示背景 | 40 项 3×404 | 34/74 有；20 个默认皮肤全部没有，insight 皮肤亦全部没有 |
+| 第七批全身 Spine | 30 项 3×404 | 本批 30 套皮肤均无 `/spine/` 的 `.skel` + `.atlas`；对照 `300401` 端点正常，排除 URL 误判 |
+| 第七批尤提姆 Spine | 11 项 3×404 | 19/30 有；10 个 insight 皮肤全缺，另 `302203`（Dikke「枪尖向上」）缺 |
+| 第七批尤提姆立绘 | 11 项 3×404 | 与尤提姆 Spine 缺失集合完全一致 |
+| 第七批 `live2dbg` 展示背景 | 20 项 3×404 | 10/30 有；10 个默认皮肤与 10 个 insight 皮肤全缺，仅各角色 `advanced` / `unique` / `roar_jukebox` 第三套有 |
+| 无名者 `314703` | 不收录 | `/garments/` 无记录，`/l2d`、`/chibi`、`headicon_img` 均 404；皮肤 ID 断档，禁止按序号推断 |
+| 乌尔里希版本号 | 记录差异 | `/profiles` 为 2.8、`/garments` 的 `garment.version` 为 2.4；`character.json` 不写版本，素材不受影响 |
 
 > 未使用任何替代图、占位图或生成素材，缺失项均如实标注。
 
@@ -971,3 +1104,4 @@ Q 版 Spine（`models/chibi/{id}`）同样只能复制目录，不能在线导�
 6. 第三批新增六角色（程和光 / 卡戎 / 狼群 / 喀嚓喀嚓 / 未锈铠 / 宽檐帽）素材与前两批同源，适用条款不变。
 7. 第四批新增八角色（J / Z女士 / 北方哨歌 / 哑谜 / 小梅斯梅尔 / 露西 / 双生舞伶 / 诺拉）素材与前三批同源，适用条款不变。
 8. 第五批新增二十角色（37 / 6 / 牙仙 / 远旅 / 卡卡尼亚 / 库珀花环 / 红弩箭 / 泥鯭的士 / 玛蒂尔达 / 坦南特 / 兔毛手袋 / 温妮弗雷德 / 洁西卡 / 梅兰妮 / 马库斯 / 可燃点 / 伊索尔德 / 维拉 / 塞梅尔维斯 / 环状水星）素材与前四批同源，适用条款不变。
+9. 第七批新增十角色（伊戈尔 / 乌尔里希 / 告死鸟 / 灰调蓝 / 奠基石 / 回声谣 / 无名者 / 赫多涅 / 纳西索斯 / 帕米埃）素材与前六批同源，适用条款不变。
